@@ -4,7 +4,7 @@ Para INFANEX y dropshipping de Aarón.
 
 ## Producto INFANEX
 
-- Mochila pañalera rosa / gris 3 en 1 que se despliega como cuna/cama plegable de 72 cm, puerto USB, impermeable.
+- Mochila pañalera 3 en 1 que se despliega como cuna/cama plegable de 72 cm, puerto USB, impermeable.
 - Tienda Shopify: infatix.myshopify.com, "Infanex™ Bolsa Maternal Todo en Uno", 49,95 € (tachado 74,55 €).
 - Colores en tienda: Gris, Verde, Morado, Azul y Negro. SIN rosa.
 - La etiqueta del proveedor "SUNSHINE DEER" sigue visible en las fotos. Para marca 100% INFANEX hay que pedir que la quiten o la pongan con INFANEX.
@@ -16,6 +16,13 @@ Para INFANEX y dropshipping de Aarón.
 - Regalos: máximo 2 € total con envío. Upsell para la cuna: máximo 10 € total con envío gratis.
 - Productos de bajo riesgo, fáciles de promocionar con vídeos generados por IA.
 - No inventes ventas, reseñas, precios ni métricas.
+
+## Reglas de venta
+
+- Comprar 1 muestra primero. Nada de stock hasta validar.
+- Tráfico orgánico antes que anuncios de pago.
+- Precio de venta: coste total + envío + margen, siempre con cifras reales verificadas.
+- El copy vende la sensación, no la lista de cosas que trae. Sin precio si Aarón no lo dice, sin afirmar stock, sin prometer colores que no están en tienda.
 
 ## Vídeos con IA (método en 3 fases)
 
