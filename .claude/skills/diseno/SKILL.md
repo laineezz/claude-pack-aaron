@@ -1,6 +1,6 @@
 # Skill: diseno
 
-Diseño para las webs y presentaciones de Aarón. Clásico y normal, que no parezca hecho por IA.
+Diseño para webs y presentaciones. Clásico y normal, que no parezca hecho por IA.
 
 ## Reglas generales
 
@@ -15,7 +15,7 @@ Diseño para las webs y presentaciones de Aarón. Clásico y normal, que no pare
 - Fotos grandes, nada de fotos pequeñas en una esquina.
 - Donde haya texto sobre foto, pon un fondo detrás SOLO del texto, de un color que haga que se lea bien.
 - Diapositivas llenas, con más texto y bien estructurado.
-- Lenguaje sencillo, como un chaval de 17 años.
+- Lenguaje sencillo y natural.
 
 ## Webs
 

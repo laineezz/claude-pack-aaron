@@ -1,6 +1,6 @@
 # claude-pack-aaron
 
-Pack pequeño y limpio para Claude Code, hecho para Aarón.
+Pack pequeño y limpio para Claude Code.
 Para presentaciones, webs, diseño y e-commerce, gastando pocos tokens.
 
 **No es una copia de claude-power-pack.** Ese repo tiene 102 MB y 4.436 archivos, y carga 800-4.000 tokens por tarea solo con sus reglas. Este pack son archivos cortos. No trae scripts, ni hooks, ni nada que se ejecute solo.
@@ -28,7 +28,7 @@ Para presentaciones, webs, diseño y e-commerce, gastando pocos tokens.
 | `.claude/commands/prompt.md` | `/prompt <para qué>` |
 | `.claude/commands/diseno.md` | `/diseno <qué quieres>` |
 
-Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejemplos concretos: el tema, los datos y los precios los pone Aarón.
+Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejemplos concretos ni datos de nadie: el tema, los datos y los precios los pone quien usa el pack.
 
 ## Cómo instalarlo en Claude Code (Windows)
 
@@ -48,8 +48,3 @@ Para usarlo en todos los proyectos, copia `.claude`, `prompts` y `CLAUDE.md` a t
 ## Ahorro de tokens, en una frase
 
 No se puede evitar que el modelo lea todo el chat cada vez: cada mensaje vuelve a leer la conversación entera, y eso es necesario para responder bien. Lo que sí ahorra es que el chat sea corto: `/clear` al cambiar de tema, `/compact` cuando ya es largo, no pegar archivos enteros y usar el modelo más barato que sirva. Todo el detalle está en `.claude/skills/ahorro-tokens/SKILL.md`.
-
-## Origen
-
-Hecho desde cero para Aarón (17 años, 2º de TAFAD, Madrid).
-Inspirado en la idea de claude-power-pack (carga por niveles, plan antes de ejecutar, verificar antes de decir “listo”), pero sin copiar ninguno de sus archivos, sin su “Council of 5” y sin sus 130+ módulos.

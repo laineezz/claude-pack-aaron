@@ -24,7 +24,7 @@ Lo que sí se puede hacer es que el chat sea más corto. Ahí es donde se ahorra
 2. **Elige el modelo más barato que sirva:**
    - Haiku: preguntas cortas, resumir, corregir texto, buscar un dato.
    - Sonnet: código normal, presentaciones, webs.
-   - Opus: solo para código difícil o trabajo largo, o si Aarón lo pide.
+   - Opus: solo para código difícil o trabajo largo, o si tú lo pides.
 3. **CLAUDE.md corto.** Se carga en cada sesión: si es largo, pagas ese coste siempre. Por eso este pack son archivos cortos.
 4. **Las skills solo cargan cuando se usan.** No hay que cargar un pack entero: cada skill se lee solo si la tarea la pide.
 5. **No recargues contexto.** No pegues el mismo archivo, prompt o historial en cada mensaje. Refiérete a él por nombre.

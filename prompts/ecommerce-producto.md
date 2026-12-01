@@ -19,7 +19,7 @@ Tienen que cumplir todo esto a la vez:
 9. Con proveedor verificado en AliExpress, con envío a [PAÍS].
 10. Validados por cuentas virales que ya los venden.
 
-Devuelve solo los que cumplan todo: nombre del producto, por qué vende, coste total con envío, precio de venta, margen, enlace de AliExpress España y enlace del vídeo viral.
+Devuelve solo los que cumplan todo: nombre del producto, por qué vende, coste total con envío, precio de venta, margen, enlace de AliExpress y enlace del vídeo viral.
 
 ---
 
