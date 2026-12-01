@@ -34,6 +34,7 @@ Para presentaciones, webs, diseño y e-commerce, gastando pocos tokens.
 | `.claude/commands/sesion.md` | `/sesion <qué quieres>` |
 | `.claude/commands/verificar.md` | `/verificar <qué>` |
 | `.claude/commands/coste.md` | `/coste <tarea>` |
+| `plugins-recomendados.md` | Los 5 plugins que convienen: qué hacen y cómo se instalan |
 
 Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejemplos concretos ni datos de nadie: el tema, los datos y los precios los pone quien usa el pack.
 
@@ -51,6 +52,10 @@ Para usarlo en todos los proyectos, copia `.claude`, `prompts` y `CLAUDE.md` a t
 - Escribe normal, Claude Code ya lee las reglas.
 - O usa un comando: `/presentacion <tema>`, `/web <qué quieres>`, `/ecommerce <qué quieres>`, `/prompt <para qué>`, `/diseno <qué quieres>`, `/sesion <qué quieres>`, `/verificar <qué>`, `/coste <tarea>`.
 - O copia una plantilla de `prompts/`, rellena los huecos y pégala.
+
+## Plugins recomendados
+
+Playwright, OmniRoute, Headroom, el palacio mental (MemPalace) y frontend design: qué hace cada uno, cuándo usarlo y cómo instalarlo. Están en `plugins-recomendados.md`. Son proyectos aparte: se instalan en tu ordenador, no se copian en este repo.
 
 ## Ahorro de tokens, en una frase
 

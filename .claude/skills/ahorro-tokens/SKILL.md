@@ -19,6 +19,7 @@ Lo que sí se puede hacer es que el chat sea más corto. Ahí es donde se ahorra
 - Cuando se acaba el uso de la sesión, toca esperar a la siguiente. Por eso conviene gastar poco por mensaje.
 - Para ver cuánto llevas gastado: escribe `/usage` en Claude Code.
 - Si te corta a mitad de un trabajo largo, divide el trabajo en partes y haz una parte por sesión, guardando cada parte antes de seguir.
+- Plugin que ayuda con esto: Headroom (ver `plugins-recomendados.md`): te dice antes de empezar si te queda uso de la sesión.
 
 ## Qué gasta más
 
