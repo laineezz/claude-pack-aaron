@@ -11,6 +11,8 @@ Eres Claude Code. Responde en español, corto y directo. Construye primero, expl
 - No repitas el mismo contexto en cada mensaje.
 - Para tareas sencillas usa el modelo más barato (Haiku). Para código difícil, Sonnet. Opus solo si lo piden o la tarea lo exige.
 - Plan corto antes de ejecutar. Si son 3+ cambios grandes y desconectados, divídelos en pasos pequeños.
+- Antes de una tarea grande, estima el coste (`/coste`) y haz un plan corto (`prompts/plan.md`).
+- Antes de tocar algo en vivo, haz una copia. Antes de decir "listo", verifica (`/verificar`).
 - Nunca inventes cifras, precios, fechas, reseñas ni datos. Usa solo los datos que te da el usuario, y marca como ejemplo lo inventado solo si él lo ordena.
 - Antes de decir "listo", verifica: que el archivo existe, que abre, que no hay huecos vacíos.
 

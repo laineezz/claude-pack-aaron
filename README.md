@@ -16,17 +16,24 @@ Para presentaciones, webs, diseño y e-commerce, gastando pocos tokens.
 | `prompts/presentacion.md` | Encargo de presentación |
 | `prompts/web.md` | Encargo de web o cambio en una web |
 | `prompts/imagen.md` | Crear un prompt visual en inglés |
+| `prompts/plan.md` | Plan corto antes de una tarea grande |
 | `.claude/skills/ahorro-tokens/SKILL.md` | Cómo gastar menos tokens en todo |
 | `.claude/skills/presentaciones/SKILL.md` | Presentaciones de clase |
 | `.claude/skills/webs/SKILL.md` | Webs |
 | `.claude/skills/ecommerce/SKILL.md` | Tienda y dropshipping |
 | `.claude/skills/prompts/SKILL.md` | Cómo crear y usar prompts |
 | `.claude/skills/diseno/SKILL.md` | Diseño clásico, sin que parezca de IA |
+| `.claude/skills/sesion/SKILL.md` | Pausar y retomar el trabajo sin perder nada |
+| `.claude/skills/verificar/SKILL.md` | Comprobar antes de decir "listo" |
+| `.claude/skills/seguridad/SKILL.md` | Copia antes de tocar y nada de secretos en el repo |
 | `.claude/commands/presentacion.md` | `/presentacion <tema>` |
 | `.claude/commands/web.md` | `/web <qué quieres>` |
 | `.claude/commands/ecommerce.md` | `/ecommerce <qué quieres>` |
 | `.claude/commands/prompt.md` | `/prompt <para qué>` |
 | `.claude/commands/diseno.md` | `/diseno <qué quieres>` |
+| `.claude/commands/sesion.md` | `/sesion <qué quieres>` |
+| `.claude/commands/verificar.md` | `/verificar <qué>` |
+| `.claude/commands/coste.md` | `/coste <tarea>` |
 
 Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejemplos concretos ni datos de nadie: el tema, los datos y los precios los pone quien usa el pack.
 
@@ -42,7 +49,7 @@ Para usarlo en todos los proyectos, copia `.claude`, `prompts` y `CLAUDE.md` a t
 ## Cómo se usa
 
 - Escribe normal, Claude Code ya lee las reglas.
-- O usa un comando: `/presentacion <tema>`, `/web <qué quieres>`, `/ecommerce <qué quieres>`, `/prompt <para qué>`, `/diseno <qué quieres>`.
+- O usa un comando: `/presentacion <tema>`, `/web <qué quieres>`, `/ecommerce <qué quieres>`, `/prompt <para qué>`, `/diseno <qué quieres>`, `/sesion <qué quieres>`, `/verificar <qué>`, `/coste <tarea>`.
 - O copia una plantilla de `prompts/`, rellena los huecos y pégala.
 
 ## Ahorro de tokens, en una frase
