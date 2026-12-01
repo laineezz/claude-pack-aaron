@@ -11,6 +11,11 @@ Para crear y usar prompts. Las plantillas están en la carpeta `prompts/` del re
 - Si el prompt es para vídeo con IA: solo el paso a paso, escena por escena, con el prompt dentro de cada paso. Nada de ejemplos de un vídeo concreto.
 - Si el prompt es visual (para imágenes): en inglés, hiperdetallado, sin nombres de artistas modernos (posteriores a 1912) y sin personajes con copyright. Solo el prompt, sin generar la imagen.
 
+## Ahorro de tokens
+
+- Un prompt por tarea. Nunca un prompt que mezcle dos cosas.
+- El prompt va en la plantilla, no en el chat: rellena los huecos y pega solo el resultado.
+
 ## Plantillas
 
 | Plantilla | Para qué |

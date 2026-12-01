@@ -16,6 +16,12 @@ Para presentaciones de clase.
 - Si el usuario pasa su versión editada y dice "no cambies el texto", no cambies ni añadas texto. Solo rellena huecos con fotos reales o contenido, y añade la diapositiva que pida.
 - Verifica cada foto a tamaño completo antes de entregar. Entrega el enlace editable y el PDF si lo pide.
 
+## Ahorro de tokens
+
+- No pidas 25 diapositivas de golpe: pide 10, revisa, y sigue con el resto.
+- Una foto por diapositiva y solo la que toca: no pidas que busque 30 fotos para elegir.
+- Si el chat ya es largo, `/compact` antes de seguir con el deck.
+
 ## Flujo corto
 
 1. Tema + número de diapositivas + datos del usuario.

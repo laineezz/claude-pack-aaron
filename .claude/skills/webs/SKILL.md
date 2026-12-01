@@ -13,6 +13,11 @@ Para webs.
 - Para réplicas exactas: fotos reales solo, transiciones graduales, y no digas que es 100% réplica hasta haberla comprobado en captura.
 - Entrega siempre el enlace en el mismo chat.
 
+## Ahorro de tokens
+
+- Un cambio por vez: hazlo, verifica en vivo, sigue. No pidas 10 cambios de golpe.
+- No le pidas que lea todo el proyecto para un cambio pequeño: dile el archivo y la parte.
+
 ## Flujo corto
 
 1. Qué web, qué cambio, en qué proyecto.

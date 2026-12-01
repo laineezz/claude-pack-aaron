@@ -24,6 +24,11 @@ Para tienda online y dropshipping.
 - Aspecto natural y orgánico, no pulido de IA. Vertical 9:16, luz natural.
 - Prompts genéricos con huecos, no ejemplos de un vídeo concreto, porque cada vídeo es de un tema diferente.
 
+## Ahorro de tokens
+
+- Una búsqueda por mensaje, con el nicho y el tope claros desde el principio.
+- Pide solo los productos que pasan el tope, no una lista de 20 para filtrar después.
+
 ## Flujo corto
 
 1. Qué producto, qué precio tope, qué problema resuelve.

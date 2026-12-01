@@ -47,4 +47,4 @@ Para usarlo en todos los proyectos, copia `.claude`, `prompts` y `CLAUDE.md` a t
 
 ## Ahorro de tokens, en una frase
 
-No se puede evitar que el modelo lea todo el chat cada vez: cada mensaje vuelve a leer la conversación entera, y eso es necesario para responder bien. Lo que sí ahorra es que el chat sea corto: `/clear` al cambiar de tema, `/compact` cuando ya es largo, no pegar archivos enteros y usar el modelo más barato que sirva. Todo el detalle está en `.claude/skills/ahorro-tokens/SKILL.md`.
+No se puede evitar que el modelo lea todo el chat cada vez: cada mensaje vuelve a leer la conversación entera, y eso es necesario para responder bien. El uso se cuenta por sesiones de 5 horas (y hay límite semanal), así que lo que sí ahorra es que el chat sea corto: `/clear` al cambiar de tema, `/compact` cuando ya es largo, no pegar archivos enteros y usar el modelo más barato que sirva. Para ver cuánto llevas gastado: `/usage`. Todo el detalle está en `.claude/skills/ahorro-tokens/SKILL.md`.

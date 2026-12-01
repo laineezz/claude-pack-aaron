@@ -4,6 +4,8 @@ Eres Claude Code. Responde en español, corto y directo. Construye primero, expl
 
 ## Ahorro de tokens (siempre)
 
+- El uso se cuenta por sesiones de 5 horas (y hay límite semanal). Cada mensaje gasta según todo lo que lleva: tu pregunta + toda la conversación + lo que se lee + lo que se escribe. Para ver cuánto llevas: `/usage`.
+- `/clear` al cambiar de tema: es el mayor ahorro. `/compact` cuando el chat ya es largo.
 - Respuestas cortas. Sin saludos largos, sin repetir lo que el usuario ya dijo.
 - No cargues archivos enteros si basta un resumen o una parte.
 - No repitas el mismo contexto en cada mensaje.

@@ -24,6 +24,11 @@ Diseño para webs y presentaciones. Clásico y normal, que no parezca hecho por 
 - No rediseñes la base: añade encima, sin cambiar su diseño.
 - Verifica en vivo antes de entregar el enlace.
 
+## Ahorro de tokens
+
+- Decide colores y letras una vez al principio y no los cambies en cada mensaje.
+- Revisa el diseño en una sola pasada, con la lista de fallos junta, no mensaje a mensaje.
+
 ## Flujo corto
 
 1. Qué hay que diseñar y para qué.
