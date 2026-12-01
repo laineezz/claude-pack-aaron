@@ -44,4 +44,6 @@ Estos 5 plugins NO vienen dentro del pack: son proyectos aparte y se instalan en
 ## Regla
 
 - Estos plugins se instalan en tu ordenador, no se copian en este repo.
+- 4 de los 5 ya vienen activados en `.claude/settings.json`: al copiar la carpeta `.claude` en un proyecto, Claude Code los instala la primera vez (te pedirá confirmarlo). Si no quieres alguno, borra su línea de ese archivo.
+- OmniRoute NO es un plugin: no puede ir en ese archivo. Se instala aparte con `npm install -g omniroute`.
 - Antes de instalar uno, lee qué pide y qué necesita. Si pide claves, no las pegues en el chat ni en el repo.

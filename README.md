@@ -34,6 +34,7 @@ Para presentaciones, webs, diseño y e-commerce, gastando pocos tokens.
 | `.claude/commands/sesion.md` | `/sesion <qué quieres>` |
 | `.claude/commands/verificar.md` | `/verificar <qué>` |
 | `.claude/commands/coste.md` | `/coste <tarea>` |
+| `.claude/settings.json` | Activa los 4 plugins en Claude Code al copiar `.claude` |
 | `plugins-recomendados.md` | Los 5 plugins que convienen: qué hacen y cómo se instalan |
 
 Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejemplos concretos ni datos de nadie: el tema, los datos y los precios los pone quien usa el pack.
@@ -43,7 +44,7 @@ Las plantillas de `prompts/` son genéricas, con huecos `[ASÍ]`. No llevan ejem
 1. En tu PC, abre una terminal en el proyecto donde quieras usarlo.
 2. Copia las carpetas `.claude` y `prompts`, y el archivo `CLAUDE.md` de este repo dentro de ese proyecto.
 3. Reinicia Claude Code.
-4. Listo. No hay que correr ningún instalador.
+4. Listo. No hay que correr ningún instalador. Al copiar `.claude`, los 4 plugins (Playwright, frontend design, Headroom y MemPalace) quedan activados en `.claude/settings.json` y Claude Code te pedirá instalarlos la primera vez. OmniRoute no es un plugin: se instala aparte con `npm install -g omniroute` (ver `plugins-recomendados.md`).
 
 Para usarlo en todos los proyectos, copia `.claude`, `prompts` y `CLAUDE.md` a tu carpeta de usuario de Claude Code (`%USERPROFILE%\.claude\` en Windows).
 
