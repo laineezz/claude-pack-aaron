@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitByTafad</title>
+<meta name="claude:search" content="Web de un centro de entrenamiento personal y nutrición, hecha como trabajo de clase. Tiene portada con foto, servicios, fotos del centro, planes, reseñas, guía fitness y un formulario de contacto de tres campos. Colores verde azulado oscuro y coral sobre blanco cálido, parecida a la web de un gimnasio pequeño.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff8f2,#0d1c1e);--card:light-dark(#ffffff,#132a2d);--ink:light-dark(#14201f,#eef4f2);--soft:light-dark(#4a5a58,#a9bcb8);
+--deep:#0e4d52;--deep2:#0a3a3e;--coral:#ff5a36;--coral2:#e8461f;--line:light-dark(#eadfd5,#21403f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:12px}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:hover{background:var(--coral2)}
+.btn.ghost{background:transparent;border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:800;font-size:22px;text-decoration:none;margin-right:auto}
+.logo b{color:var(--coral)}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:500;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+header .btn{min-height:42px;padding:0 18px}
+@media(max-width:820px){nav{display:none}}
+
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
+.hero h1{font-size:clamp(44px,7vw,80px);margin:10px 0 18px}
+.hero .tag{color:#ffd2c6;font-weight:700}
+.hero p.lead{font-size:19px;max-width:30em;opacity:.92}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.stars{display:flex;align-items:center;gap:10px;font-weight:700}
+.stars span{color:#ffc24a;letter-spacing:2px;font-size:20px}
+.hero figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 30px 60px #0005}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:28px}.hero figure{order:-1;aspect-ratio:4/3}}
+
+.perks{background:var(--coral);color:#fff}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:22px;padding-bottom:22px}
+.perks div{font-weight:700;font-size:17px;display:flex;align-items:center;gap:10px}
+.perks svg{flex:none}
+@media(max-width:820px){.perks .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding:72px 0}
+.intro{color:var(--soft);font-size:18px;max-width:42em;margin-bottom:32px}
+
+.serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.serv article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.serv article p{color:var(--soft);margin-top:8px}
+.serv .ico{width:48px;height:48px;border-radius:14px;background:var(--deep);color:#fff;display:grid;place-items:center;margin-bottom:16px}
+.serv .big{grid-row:span 2;padding:0;overflow:hidden;display:flex;flex-direction:column;background:var(--deep);color:#fff;border:0}
+.serv .big figure{margin:0;flex:1;min-height:240px}
+.serv .big div{padding:24px}
+.serv .big p{color:#d7e6e3}
+@media(max-width:900px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}.serv .big{grid-row:auto;grid-column:1/-1}}
+@media(max-width:560px){.serv{grid-template-columns:1fr}}
+
+.centro{background:var(--deep2);color:#fff}
+.centro .intro{color:#c9dcd8}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.gal figure{margin:0;position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4}
+.gal figure:first-child{aspect-ratio:auto}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:#14201f;font-weight:700;padding:8px 14px;border-radius:999px}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr}.gal figure:first-child{grid-column:1/-1;aspect-ratio:16/10}}
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.plan.top{background:var(--deep);color:#fff;border:0;transform:translateY(-8px);box-shadow:0 20px 40px #0e4d5240}
+.plan .badge{align-self:flex-start;background:var(--coral);color:#fff;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px}
+.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;flex:1}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.4' fill='none'/%3E%3C/svg%3E") center/14px no-repeat}
+.plan .price{font-size:15px;color:var(--soft)}
+.plan.top .price{color:#c9dcd8}
+.plan .btn{width:100%}
+.plan:not(.top) .btn{background:var(--deep)}
+@media(max-width:900px){.plans{grid-template-columns:1fr}.plan.top{transform:none}}
+
+.guia{background:var(--coral);color:#fff}
+.guia .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.guia figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.guia p{font-size:18px;margin:10px 0 24px}
+.guia .btn{background:#fff;color:var(--coral2)}
+@media(max-width:820px){.guia .wrap{grid-template-columns:1fr}}
+
+.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.rev .st{color:#f2a900;letter-spacing:2px;font-size:20px}
+.rev .st i{color:var(--line);font-style:normal}
+.rev q{display:block;font-size:18px;margin:10px 0}
+.rev .who{font-weight:700}
+.rev .ans{margin-top:16px;padding:14px 16px;border-radius:14px;background:light-dark(#eef5f4,#0f2224);font-size:15px}
+.rev .ans b{color:var(--deep)}
+:root[data-theme=dark] .rev .ans b{color:#7fd1c7}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:820px){.revs{grid-template-columns:1fr}}
+
+.amigo{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:40px}
+.amigo h3{font-size:26px}
+.amigo p{color:var(--soft);margin-top:6px}
+
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.contact .intro{color:#c9dcd8}
+.info{display:grid;gap:16px;margin-top:8px}
+.info div{display:flex;gap:12px}
+.info svg{flex:none;margin-top:2px}
+.info a{color:#ffd2c6}
+form{background:#fff;color:#14201f;border-radius:22px;padding:28px;display:grid;gap:14px}
+form h3{font-size:24px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border:1.5px solid #d6ccc2;border-radius:12px;background:#fff;color:#14201f}
+#msg{font-weight:700;color:var(--deep);min-height:1.5em}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+
+footer{background:#081f21;color:#a9bcb8;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer b{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio">FitBy<b>Tafad</b></a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#centro">El centro</a>
+      <a href="#planes">Planes</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn" href="#contacto">Clase gratis</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="tag">Entrenamiento personal y nutrición en Torrejón de Ardoz</p>
+      <h1>Tu mejor versión</h1>
+      <p class="lead">Un plan hecho para ti, con nutrición incluida y alguien que te sigue cada semana. Tu primera sesión es gratis.</p>
+      <div class="cta">
+        <a class="btn" href="#contacto">Empezar ahora</a>
+        <a class="btn ghost" href="#planes">Ver planes</a>
+      </div>
+      <div class="stars"><span>★★★★★</span> 5,0 en Google</div>
+    </div>
+    <figure><img src="hero.jpg" alt="Entrenador personal ayudando a una clienta en el gimnasio"></figure>
+  </div>
+</section>
+
+<div class="perks">
+  <div class="wrap" id="perks"></div>
+</div>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2>Lo que hacemos</h2>
+    <p class="intro">Entrenamiento y comida van juntos. Por eso trabajamos las dos cosas, en el centro o desde casa.</p>
+    <div class="serv">
+      <article class="big">
+        <figure><img src="nutricion.jpg" alt="Comida sana preparada para la semana"></figure>
+        <div><h3>Planes de nutrición</h3><p>Un plan de comidas adaptado a tu objetivo, para que lo que entrenas se note.</p></div>
+      </article>
+      <div id="serv" style="display:contents"></div>
+    </div>
+  </div>
+</section>
+
+<section class="centro" id="centro">
+  <div class="wrap">
+    <h2>Así es el centro</h2>
+    <p class="intro">Un centro pequeño, resultados grandes. Tres zonas para entrenar como quieras.</p>
+    <div class="gal">
+      <figure><img src="pesas.jpg" alt="Zona de peso libre"><figcaption>Zona de peso libre</figcaption></figure>
+      <figure><img src="cardio.jpg" alt="Zona de cardio con cintas"><figcaption>Zona de cardio</figcaption></figure>
+      <figure><img src="grupo.jpg" alt="Clase en grupo"><figcaption>Clases en grupo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="planes">
+  <div class="wrap">
+    <h2>Elige tu plan</h2>
+    <p class="intro">Sin permanencia. Si no te convence, lo dejas cuando quieras.</p>
+    <div class="plans" id="plans"></div>
+  </div>
+</section>
+
+<section class="guia">
+  <div class="wrap">
+    <figure><img src="guia.jpg" alt="Entrenamiento en casa"></figure>
+    <div>
+      <h2>Libro guía de fitness y salud</h2>
+      <p>Nuestra guía para entrenar en casa o en el gimnasio, con consejos de alimentación. Compra fácil y segura, y te la enviamos en 24 a 48 horas.</p>
+      <a class="btn" href="#contacto">Quiero la guía</a>
+    </div>
+  </div>
+</section>
+
+<section id="opiniones">
+  <div class="wrap">
+    <h2>Lo que dicen de nosotros</h2>
+    <p class="intro">Respondemos a todas las reseñas, las buenas y las malas, en menos de 24 horas.</p>
+    <div class="revs" id="revs"></div>
+    <p class="note">Reseñas de ejemplo del trabajo de clase.</p>
+    <div class="amigo">
+      <div><h3>Trae a un amigo</h3><p>Si convences a un amigo, los dos tenéis descuento.</p></div>
+      <a class="btn" href="#contacto">Apuntarnos juntos</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Reserva tu clase gratis</h2>
+      <p class="intro">Déjanos tus datos y te escribimos por WhatsApp para elegir el día. Sales de la primera sesión con tu plan de entrenamiento.</p>
+      <div class="info">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff5a36" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Av. Premios Nobel, 28850 Torrejón de Ardoz (Madrid)<br><a href="https://www.google.com/maps/search/?api=1&query=Av.+Premios+Nobel+28850+Torrej%C3%B3n+de+Ardoz">Ver en Google Maps</a></span></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff5a36" stroke-width="2"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-4-1z"/></svg>
+          <span>Atención por WhatsApp y en el centro</span></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff5a36" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          <span>Clases en el centro y online</span></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <h3>Tu primera sesión, gratis</h3>
+      <label>Nombre<input id="f-name" name="name" autocomplete="name" required></label>
+      <label>Email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+      <label>WhatsApp<input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <button class="btn" type="submit">Empezar ahora</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>FitByTafad</b> · Entrenamiento personal y nutrición · Torrejón de Ardoz</span>
+    <span>Web de ejemplo para el trabajo TB4 de Digitalización · 2ºE TAFAD Madrid</span>
+  </div>
+</footer>
+
+<script>
+{
+const ck='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>';
+const perks=['Plan a medida','Nutrición incluida','Seguimiento semanal','Sin permanencia'];
+document.getElementById('perks').innerHTML=perks.map(p=>`<div>${ck}${p}</div>`).join('');
+
+const ic={
+ uno:'<path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/>',
+ seg:'<path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/>',
+ libro:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5"/>',
+ online:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'};
+const serv=[
+ ['uno','Entrenamiento personal 1 a 1','Tú y tu entrenador. Cada sesión pensada para tu nivel y tu objetivo.'],
+ ['seg','Suscripción con seguimiento','Revisamos tu progreso cada semana y ajustamos el plan.'],
+ ['libro','Libro guía de fitness','Para entrenar por tu cuenta en casa o en el gimnasio.'],
+ ['online','Clases online','Si no puedes venir, entrenas con nosotros desde casa.']];
+document.getElementById('serv').innerHTML=serv.map(([i,t,d])=>`<article><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${ic[i]}</svg></div><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const plans=[
+ {t:'Entrenamiento personal',d:'Para empezar a entrenar bien.',i:['Sesiones 1 a 1 en el centro','Plan de entrenamiento a medida','Acceso a las clases en grupo']},
+ {t:'Suscripción completa',d:'Entreno y comida, todo junto.',top:1,i:['Plan de entrenamiento a medida','Plan de nutrición incluido','Seguimiento semanal','Sin permanencia']},
+ {t:'Nutrición',d:'Si ya entrenas por tu cuenta.',i:['Plan de nutrición a medida','Revisión de tu progreso','Atención por WhatsApp']}];
+document.getElementById('plans').innerHTML=plans.map(p=>`<div class="plan${p.top?' top':''}">${p.top?'<span class="badge">El más elegido</span>':''}<h3>${p.t}</h3><p>${p.d}</p><ul>${p.i.map(x=>`<li>${x}</li>`).join('')}</ul><p class="price">Te contamos el precio por WhatsApp</p><a class="btn" href="#contacto">Lo quiero</a></div>`).join('');
+
+const revs=[
+ {s:5,q:'¡Calidad increíble! Es raro encontrar algo que cumpla con todos los requisitos, pero esto lo hizo. ¡Se lo recomendaré a todos los que conozco!',w:'Estefi M.',a:'¡Muchísimas gracias, Estefi! Nos alegra que el plan se adapte a lo que buscabas. ¡A seguir sumando resultados!'},
+ {s:2,q:'El plan está bien, pero la guía tardó casi una semana en llegar y nadie me avisó del retraso.',w:'Cliente',a:'Sentimos mucho la espera y que nadie te avisara, tienes toda la razón. Ya enviamos la guía en 24-48 h y avisamos por WhatsApp de cualquier retraso. Escríbenos y te compensamos con una sesión gratuita.'}];
+document.getElementById('revs').innerHTML=revs.map(r=>`<div class="rev"><div class="st" aria-label="${r.s} de 5 estrellas">${'★'.repeat(r.s)}<i>${'★'.repeat(5-r.s)}</i></div><q>${r.q}</q><p class="who">${r.w}</p><p class="ans"><b>Respuesta de FitByTafad:</b> ${r.a}</p></div>`).join('');
+
+const f=document.getElementById('form'),m=document.getElementById('msg');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=f.name.value.trim(),em=f.email.value.trim(),t=f.tel.value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(em)||t.replace(/\D/g,'').length<9){m.textContent='Rellena tu nombre, un email válido y tu WhatsApp.';return}
+ m.textContent='¡Gracias, '+n.split(' ')[0]+'! Es una web de ejemplo, así que no se ha enviado nada.';
+ f.reset();
+});
+}
+</script>
+</body>
+</html>
