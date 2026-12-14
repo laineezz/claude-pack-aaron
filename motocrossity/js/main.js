@@ -17,6 +17,21 @@
   });
   $$('[data-day="'+d+'"]').forEach(function(r){r.classList.add('today')});
 
+  // Planificador: elegir día
+  $$('[data-planner]').forEach(function(pl){
+    var btns=$$('.day',pl);
+    function pick(btn){
+      btns.forEach(function(x){x.classList.toggle('on',x===btn);x.setAttribute('aria-pressed',x===btn)});
+      $('.pl-name',pl).textContent=btn.dataset.name;
+      $('.pl-h',pl).textContent=btn.dataset.h;
+      $('.pl-p',pl).textContent=btn.dataset.p;
+      pl.classList.toggle('is-today',+btn.dataset.d===d);
+      pl.classList.toggle('is-rd',btn.dataset.d==='3');
+    }
+    btns.forEach(function(x){if(+x.dataset.d===d)x.classList.add('today');x.addEventListener('click',function(){pick(x)})});
+    pick(btns.filter(function(x){return +x.dataset.d===d})[0]||btns[0]);
+  });
+
   // Vídeo de portada: versión ligera en móvil
   var v=$('.hero-media video');
   if(v){var src=window.innerWidth<768?v.dataset.m:v.dataset.d;

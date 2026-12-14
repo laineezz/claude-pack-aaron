@@ -133,22 +133,37 @@ def cta(title, text, img="video-27.webp"):
 </div></section>'''
 
 
+# Precio "desde" de cada día (tarifas de la web actual: miércoles Rider Day 17,99€; L-M-J 19,99€; V-S-D 23,99€)
+DAY_PRICE = {1: "19,99€", 2: "19,99€", 3: "17,99€", 4: "19,99€", 5: "23,99€", 6: "23,99€", 0: "23,99€"}
+DAY_SHORT = {"Lunes": "Lun", "Martes": "Mar", "Miércoles": "Mié", "Jueves": "Jue", "Viernes": "Vie", "Sábado": "Sáb", "Domingo": "Dom"}
+
+
 def visit():
-    rows = "".join(f'<tr data-day="{n}"><td>{d}</td><td>{h}</td></tr>' for d, n, h in HOURS)
+    days = "".join(f'<button class="day{" on" if n==1 else ""}" type="button" data-d="{n}" data-name="{d}" data-h="{h}" data-p="{DAY_PRICE[n]}" aria-pressed="{"true" if n==1 else "false"}">{DAY_SHORT[d]}</button>' for d, n, h in HOURS)
     return f'''<section class="sec" id="visitanos"><div class="wrap">
-<div class="sec-head rv"><span class="eyebrow">Visítanos</span><h2>Ven a <span class="hl">pilotar</span></h2>
-<p class="lead">Torrejón de Ardoz, a 20 minutos de Madrid.</p></div>
-<div class="visit">
-  <div class="info-card rv"><h3>Horarios</h3><table class="hours">{rows}</table></div>
-  <div class="info-card rv"><h3>Contacto</h3>
-    <ul class="info-list">
-      <li>{I["pin"]}<div><small>Dirección</small><a href="{MAPS}" target="_blank" rel="noopener">{ADDR}<br>{CITY}</a></div></li>
-      <li>{I["phone"]}<div><small>Teléfono</small><a href="tel:{TEL}">{TEL_TXT}</a></div></li>
-      <li>{I["mail"]}<div><small>Email</small><a href="mailto:{MAIL}">{MAIL}</a></div></li>
-    </ul>
-    <div class="btns"><a class="btn btn--primary btn--block" href="{BOOK}" target="_blank" rel="noopener">Reservar tanda</a><a class="btn btn--ghost btn--block" href="{MAPS}" target="_blank" rel="noopener">Cómo llegar</a></div>
+<div class="sec-head rv"><span class="eyebrow">Reserva</span><h2>Elige tu <span class="hl">día</span></h2>
+<p class="lead">Mira el horario y el precio. La hora y las plazas libres, en la reserva online.</p></div>
+<div class="planner">
+  <div class="pl-card rv" data-planner>
+    <span class="status pl-status"><i></i><b>Horario de hoy</b></span>
+    <div class="days" aria-label="Día de la semana">{days}</div>
+    <div class="pl-day"><span class="pl-name">Lunes</span><span class="pl-today">Hoy</span><span class="pl-rd">Rider Day</span></div>
+    <div class="pl-info">
+      <div>{I["clock"]}<small>Horario</small><strong class="pl-h">16:00 – 21:00h</strong></div>
+      <div>{I["bolt"]}<small>Tandas desde</small><strong class="pl-p">19,99€</strong></div>
+    </div>
+    <a class="btn btn--primary btn--block" href="{BOOK}" target="_blank" rel="noopener">{I["cal"]}Ver horas libres</a>
+    <p class="pl-note">¿Grupo de 15 o más? <a href="contacto.html">Pide precio especial</a> · <a href="tarifas.html">Todas las tarifas</a></p>
   </div>
-  <div class="map rv"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Motocrossity en Torrejón de Ardoz" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <div class="pl-side rv">
+    <ul class="pl-contact">
+      <li><a href="{MAPS}" target="_blank" rel="noopener">{I["pin"]}<span><small>Dirección</small>{ADDR}<br>{CITY}</span></a></li>
+      <li><a href="tel:{TEL}">{I["phone"]}<span><small>Teléfono</small>{TEL_TXT}</span></a></li>
+      <li><a href="mailto:{MAIL}">{I["mail"]}<span><small>Email</small>{MAIL}</span></a></li>
+    </ul>
+    <div class="map"><iframe src="{MAP_EMBED}" loading="lazy" title="Mapa de Motocrossity en Torrejón de Ardoz" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <a class="btn btn--dark btn--block" href="{MAPS}" target="_blank" rel="noopener">{I["pin"]}Cómo llegar</a>
+  </div>
 </div></div></section>'''
 
 
