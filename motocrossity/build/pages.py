@@ -61,7 +61,7 @@ def tarifas():
     <div class="bono hot"><div class="bn-name">Bono Crew 100</div><span class="bn-gift">20€ de regalo</span><div class="bn-price"><strong>80€</strong><span>100€ de acción</span></div><p>Para ir con tus colegas. Válido 4 meses.</p><a class="btn btn--primary btn--block" href="{VOUCHERS}" target="_blank" rel="noopener">Comprar</a></div>
   </div></div>
 </div></section>
-{cta("Reserva tu tanda online", "Elige día y hora en un minuto.")}
+{cta("Reserva tu tanda online", "Elige día y hora online.")}
 ''' + foot()
 
 

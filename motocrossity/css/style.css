@@ -507,3 +507,6 @@ body{padding-bottom:60px}
 }
 
 @media(max-width:640px){.tabs{gap:6px}.tab{padding:9px 10px;font-size:.82rem;letter-spacing:.02em}}
+.hero-price{position:absolute;left:16px;bottom:26px;z-index:2;background:var(--orange);color:#fff;font:italic 800 1.9rem/1 var(--head);padding:8px 16px 9px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.hero-price small{display:block;font:700 .62rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;font-style:normal;opacity:.9;margin-bottom:3px}
+@media(min-width:960px){.hero-price{left:auto;right:28px;bottom:28px;font-size:2.6rem;padding:12px 24px 13px}}
