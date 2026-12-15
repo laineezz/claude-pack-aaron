@@ -1,6 +1,7 @@
 Fotos de la web (se activan solas al guardarlas aquí, sin tocar el código):
 
   hero.jpg            Portada: una persona tatuando, horizontal, mínimo 1920 px de ancho
+  hero-2.jpg, hero-3.jpg   (opcional) más fotos de portada: se alternan solas cada 6 segundos
   menu.jpg            Fondo del menú en móvil: vertical, mínimo 900 px de ancho
   estudio.jpg         Sección "El estudio": vertical, mínimo 1000 px de ancho
   estilo-acuarela.jpg, estilo-bg.jpg, estilo-black.jpg,
