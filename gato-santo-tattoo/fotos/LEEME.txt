@@ -1,15 +1,13 @@
-Fotos de la web (se activan solas al guardarlas aquí, sin tocar el código):
+Fotos de la web.
 
-  hero.jpg            Portada: una persona tatuando, horizontal, mínimo 1920 px de ancho
-  hero-2.jpg, hero-3.jpg   (opcional) más fotos de portada: se alternan solas cada 6 segundos
-  menu.jpg            Fondo del menú en móvil: vertical, mínimo 900 px de ancho
-  estudio.jpg         Sección "El estudio": vertical, mínimo 1000 px de ancho
-  estilo-fine.jpg, estilo-orna.jpg, estilo-japo.jpg,
-  estilo-bg.jpg, estilo-black.jpg, estilo-cover.jpg
-                      Una foto por estilo de tatuaje (cuadrada o vertical)
+  t/NN.jpg   Miniatura (640 px) que se ve en la rejilla y en la portada
+  g/NN.jpg   Versión grande (1400 px) que se abre en el visor
+  estilo-real.jpg, estilo-mascotas.jpg, estilo-color.jpg,
+  estilo-orna.jpg, estilo-fine.jpg, estilo-neo.jpg   Fondo de cada tarjeta de estilo
+  estudio.jpg   Sección "El estudio"       menu.jpg   Fondo del menú en móvil
 
-Galería de trabajos: guarda las fotos aquí (trabajo-01.jpg, trabajo-02.jpg...) y
-añádelas en index.html, dentro de "galeria: []", así:
-  { src: 'fotos/trabajo-01.jpg', alt: 'Descripción corta del tatuaje' },
+Añadir una foto nueva a la galería: guarda la grande en g/31.jpg y la pequeña en t/31.jpg
+y añade una línea en index.html, dentro de "galeria: [ ... ]":
+  { src: 'fotos/g/31.jpg', thumb: 'fotos/t/31.jpg', alt: 'Descripción corta del tatuaje' },
 
-Usa solo fotos reales del estudio o con licencia para usarlas. Nada de fotos generadas con IA.
+Usa solo fotos reales del estudio. Nada de fotos generadas con IA.

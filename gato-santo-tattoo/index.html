@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gato Santo Tattoo · Estudio de tatuajes en Alcalá de Henares</title>
-<meta name="description" content="Gato Santo Tattoo, estudio de tatuajes en Alcalá de Henares. Fine line, ornamental y mandalas, japonés, black & grey y blackwork. Pide tu cita por WhatsApp.">
+<meta name="description" content="Gato Santo Tattoo, estudio de tatuajes en Alcalá de Henares. Realismo, color, ornamental, fine line, retratos de mascotas y neotradicional. Pide tu cita por WhatsApp.">
 <meta name="theme-color" content="#0b0a08">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gato Santo Tattoo · Alcalá de Henares">
@@ -147,9 +147,15 @@ section{padding:clamp(3.2rem,7vw,5.2rem) 0;position:relative;scroll-margin-top:6
 .foto-fondo .pase{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease}
 .foto-fondo .pase.on{opacity:1}
 .portada::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,10,8,.55) 0%,rgba(11,10,8,.25) 35%,rgba(11,10,8,.92) 100%)}
-.portada .gato{position:absolute;z-index:-1;right:-14vw;top:9vh;width:min(92vw,620px);opacity:.5}
+.cinta{position:absolute;inset:0;z-index:-2;display:flex;gap:10px;padding:0 10px;opacity:.42;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)}
+.cinta .col{flex:1;display:flex;flex-direction:column;gap:10px;padding-bottom:10px;animation:sube 80s linear infinite}
+.cinta .col:nth-child(2){animation-direction:reverse;animation-duration:96s}
+.cinta .col:nth-child(3){display:none;animation-duration:70s}
+.cinta img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block}
+@keyframes sube{to{transform:translateY(-50%)}}
 .portada .cont{position:relative}
-.portada h1{font-size:clamp(3.6rem,19vw,10.5rem);line-height:.92;color:var(--hueso);letter-spacing:.005em}
+.portada h1{font-size:clamp(3.6rem,19vw,8.6rem);line-height:.92;color:var(--hueso);letter-spacing:.005em}
 .portada h1 span{display:block;color:var(--oro)}
 .portada .lema{font-size:clamp(1.05rem,3.6vw,1.3rem);color:#e2dac6;max-width:32rem;margin:1.2rem 0 0}
 .portada .acciones{display:flex;flex-direction:column;gap:.8rem;margin-top:1.6rem;max-width:340px}
@@ -188,7 +194,7 @@ section{padding:clamp(3.2rem,7vw,5.2rem) 0;position:relative;scroll-margin-top:6
 .estilo{background:var(--negro);border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem 1.5rem 1.7rem;display:grid;gap:.8rem;align-content:start;transition:background .35s,border-color .35s}
 .estilo:hover{background:var(--carbon-2);border-color:var(--oro)}
 .estilo{position:relative;overflow:hidden;isolation:isolate}
-.estilo.con-foto{min-height:300px;align-content:end;background:linear-gradient(180deg,rgba(11,10,8,.15) 0%,rgba(11,10,8,.92) 78%),var(--foto) center/cover no-repeat}
+.estilo.con-foto{min-height:340px;align-content:end;background:linear-gradient(180deg,rgba(11,10,8,.15) 0%,rgba(11,10,8,.92) 78%),var(--foto) center/cover no-repeat}
 .estilo.con-foto .ico{display:none}
 .estilo.con-foto p{color:#e2dac6}
 .estilo .ico{width:64px;height:64px}
@@ -199,7 +205,10 @@ section{padding:clamp(3.2rem,7vw,5.2rem) 0;position:relative;scroll-margin-top:6
 
 /* ---------- Galería ---------- */
 .rejilla-galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-inline:calc(50% - 50vw)}
-.foto{padding:0;border:0;background:var(--carbon);cursor:zoom-in;position:relative;overflow:hidden;aspect-ratio:1;border-radius:0}
+.foto{padding:0;border:0;background:var(--carbon);cursor:zoom-in;position:relative;overflow:hidden;aspect-ratio:3/4;border-radius:0}
+.foto.extra{display:none}
+.todas .foto.extra{display:block}
+.mas{display:flex;justify-content:center;margin:1.6rem 0 0}
 .foto img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .4s}
 .foto:hover img{transform:scale(1.05)}
 .foto::after{content:"";position:absolute;inset:0;border:1px solid transparent;transition:border-color .3s;pointer-events:none}
@@ -369,12 +378,13 @@ footer a:hover{text-decoration:underline}
   .gato .dibuja{animation:none;stroke-dashoffset:0}
   .gato .aparece{animation:none;opacity:1}
   .gato .gira{animation:none}
+  .cinta .col{animation:none}
+  .banda div{animation:none}
   *{transition-duration:.01ms!important}
 }
 
 /* ---------- Tablet ---------- */
 @media (min-width:640px){
-  .rejilla-galeria{grid-template-columns:repeat(3,1fr)}
   .rejilla-estilos{grid-template-columns:repeat(2,1fr)}
   .fila{grid-template-columns:1fr 1fr}
   .portada .acciones{flex-direction:row;max-width:none}
@@ -396,13 +406,15 @@ footer a:hover{text-decoration:underline}
   .burger,.menu{display:none}
   .portada{padding:8rem 0 4rem}
   .portada .cont{padding-left:4.5rem}
-  .portada .gato{right:3vw;top:12vh;width:min(46vw,640px);opacity:.75}
+  .cinta{inset:0 0 0 auto;width:48vw;opacity:.95}
+  .cinta .col:nth-child(3){display:flex}
+  .portada::before{background:linear-gradient(90deg,rgba(11,10,8,.97) 0%,rgba(11,10,8,.86) 36%,rgba(11,10,8,.05) 68%),linear-gradient(180deg,rgba(11,10,8,.5) 0%,transparent 25%,transparent 75%,rgba(11,10,8,.7) 100%)}
   .portada .acciones{flex-direction:row;max-width:none}
   .lateral{display:block;position:absolute;left:1.6rem;bottom:4rem;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--titulos);font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--oro-claro);font-size:.95rem;padding-top:3.4rem;border-top:0}
   .lateral::after{content:"";position:absolute;left:50%;top:-40px;height:34px;width:1px;background:var(--oro)}
   .rejilla-estilos{grid-template-columns:repeat(3,1fr)}
-  .rejilla-galeria{grid-template-columns:repeat(4,1fr)}
-  .foto:nth-child(7n+1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .rejilla-galeria{grid-template-columns:repeat(4,1fr);grid-auto-flow:dense}
+  .foto:nth-child(9n+1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
   .dos{grid-template-columns:1fr 1fr;gap:1.8rem}
   .sobre{grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:center}
   .resenas{grid-template-columns:1fr 1fr;gap:1.8rem}
@@ -471,22 +483,7 @@ footer a:hover{text-decoration:underline}
 <main>
 <!-- ======= Portada ======= -->
 <section class="portada" id="inicio">
-  <div class="foto-fondo" id="foto-hero" aria-hidden="true"></div>
-  <div class="gato" aria-hidden="true">
-    <svg viewBox="0 0 220 220">
-      <g class="gira aparece fino">
-        <circle class="trazo fino" cx="110" cy="110" r="106"/>
-        <circle class="trazo fino" cx="110" cy="110" r="98" stroke-dasharray="1 7"/>
-      </g>
-      <g class="aparece"><path class="trazo fino" d="M110 2v10M110 208v10M2 110h10M208 110h10M34 34l7 7M179 179l7 7M186 34l-7 7M41 179l-7 7"/></g>
-      <ellipse class="trazo dibuja" pathLength="1" cx="110" cy="24" rx="36" ry="8"/>
-      <path class="trazo dibuja" pathLength="1" d="M62 124C62 96 72 76 84 66L78 36l28 20q4-1.5 8 0l28-20-6 30c12 10 22 30 22 58 0 28-20 46-48 46s-48-18-48-46z"/>
-      <path class="trazo dibuja" pathLength="1" d="M86 112q8-8 16 0q-8 6-16 0M118 112q8-8 16 0q-8 6-16 0"/>
-      <path class="trazo dibuja" pathLength="1" d="M105 130h10l-5 7zM110 137v7M110 144q-6 6-12 2M110 144q6 6 12 2"/>
-      <path class="trazo fino dibuja" pathLength="1" d="M70 134L36 127M70 142L36 148M150 134l34-7M150 142l34 6"/>
-      <g class="aparece"><ellipse class="ojo" cx="94" cy="113" rx="1.8" ry="3.2"/><ellipse class="ojo" cx="126" cy="113" rx="1.8" ry="3.2"/></g>
-    </svg>
-  </div>
+  <div class="cinta" id="cinta" aria-hidden="true"></div>
   <p class="lateral" aria-hidden="true">Tatuajes · A medida · Alcalá de Henares</p>
   <div class="cont">
     <h1>Gato Santo <span>Tattoo</span></h1>
@@ -509,7 +506,7 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 <div class="banda" aria-hidden="true">
-  <div><span>Fine line</span><span>Ornamental</span><span>Japonés</span><span>Black &amp; grey</span><span>Blackwork</span><span>Cubrir cicatrices</span></div><div><span>Fine line</span><span>Ornamental</span><span>Japonés</span><span>Black &amp; grey</span><span>Blackwork</span><span>Cubrir cicatrices</span></div>
+  <div><span>Realismo</span><span>Retratos de mascotas</span><span>Color</span><span>Ornamental</span><span>Fine line</span><span>Neotradicional</span></div><div><span>Realismo</span><span>Retratos de mascotas</span><span>Color</span><span>Ornamental</span><span>Fine line</span><span>Neotradicional</span></div>
 </div>
 
 <!-- ======= Estilos ======= -->
@@ -682,8 +679,8 @@ footer a:hover{text-decoration:underline}
         <label for="f-estilo">Estilo</label>
         <select id="f-estilo" name="estilo">
           <option value="">No lo sé, que me aconseje</option>
-          <option>Fine line</option><option>Ornamental y mandalas</option><option>Japonés</option>
-          <option>Black & grey</option><option>Blackwork</option><option>Cubrir una cicatriz</option>
+          <option>Realismo</option><option>Retrato de mascota</option><option>Color</option>
+          <option>Ornamental y mandalas</option><option>Fine line</option><option>Neotradicional</option><option>Cubrir una cicatriz</option>
         </select>
       </div>
       <fieldset>
@@ -810,9 +807,38 @@ const ESTUDIO = {
   notaGoogle: null,
   resenasGoogle: null,
 
-  // Fotos de la galería. Pon aquí las fotos reales de los tatuajes del estudio:
-  // { src: 'fotos/trabajo-01.jpg', alt: 'Descripción corta del tatuaje' }
-  galeria: []
+  // Fotos de la galería (grande para el visor, pequeña para la rejilla):
+  // { src: 'fotos/g/31.jpg', thumb: 'fotos/t/31.jpg', alt: 'Descripción corta del tatuaje' }
+  galeria: [
+    { src: 'fotos/g/01.jpg', thumb: 'fotos/t/01.jpg', alt: "Dos leones en realismo black & grey" },
+    { src: 'fotos/g/02.jpg', thumb: 'fotos/t/02.jpg', alt: "Pantera con peonía en color" },
+    { src: 'fotos/g/03.jpg', thumb: 'fotos/t/03.jpg', alt: "Fénix en color" },
+    { src: 'fotos/g/04.jpg', thumb: 'fotos/t/04.jpg', alt: "Mandala ornamental en la mano" },
+    { src: 'fotos/g/05.jpg', thumb: 'fotos/t/05.jpg', alt: "Retrato de galgo con flores" },
+    { src: 'fotos/g/06.jpg', thumb: 'fotos/t/06.jpg', alt: "Retrato en black & grey con marco ornamental" },
+    { src: 'fotos/g/07.jpg', thumb: 'fotos/t/07.jpg', alt: "Loto en fine line con ornamento" },
+    { src: 'fotos/g/08.jpg', thumb: 'fotos/t/08.jpg', alt: "Búho neotradicional en la espalda" },
+    { src: 'fotos/g/09.jpg', thumb: 'fotos/t/09.jpg', alt: "Murciélago ilustrado en color" },
+    { src: 'fotos/g/10.jpg', thumb: 'fotos/t/10.jpg', alt: "León ornamental con ojos azules" },
+    { src: 'fotos/g/11.jpg', thumb: 'fotos/t/11.jpg', alt: "Hada bailarina en black & grey" },
+    { src: 'fotos/g/12.jpg', thumb: 'fotos/t/12.jpg', alt: "Calaveras enamoradas en un corazón" },
+    { src: 'fotos/g/13.jpg', thumb: 'fotos/t/13.jpg', alt: "Gatos con flores en black & grey" },
+    { src: 'fotos/g/14.jpg', thumb: 'fotos/t/14.jpg', alt: "Dragón y cruz celta" },
+    { src: 'fotos/g/15.jpg', thumb: 'fotos/t/15.jpg', alt: "Diseño ornamental en las manos" },
+    { src: 'fotos/g/16.jpg', thumb: 'fotos/t/16.jpg', alt: "Retrato femenino con flores y telaraña" },
+    { src: 'fotos/g/17.jpg', thumb: 'fotos/t/17.jpg', alt: "Lirios en fine line con detalles en rojo" },
+    { src: 'fotos/g/18.jpg', thumb: 'fotos/t/18.jpg', alt: "Bulldog francés con flores" },
+    { src: 'fotos/g/19.jpg', thumb: 'fotos/t/19.jpg', alt: "Abeja con flores y ornamento" },
+    { src: 'fotos/g/20.jpg', thumb: 'fotos/t/20.jpg', alt: "Fénix en acuarela negra" },
+    { src: 'fotos/g/21.jpg', thumb: 'fotos/t/21.jpg', alt: "Retrato de perrita yorkshire" },
+    { src: 'fotos/g/22.jpg', thumb: 'fotos/t/22.jpg', alt: "Helecho y peonías en el brazo" },
+    { src: 'fotos/g/23.jpg', thumb: 'fotos/t/23.jpg', alt: "Diseño geométrico con ojo de Horus y calavera" },
+    { src: 'fotos/g/24.jpg', thumb: 'fotos/t/24.jpg', alt: "Flores y pájaro en fine line" },
+    { src: 'fotos/g/25.jpg', thumb: 'fotos/t/25.jpg', alt: "Personaje de anime con flores" },
+    { src: 'fotos/g/26.jpg', thumb: 'fotos/t/26.jpg', alt: "Carta del tarot The Lovers" },
+    { src: 'fotos/g/27.jpg', thumb: 'fotos/t/27.jpg', alt: "Diseño ornamental en el hombro" },
+    { src: 'fotos/g/28.jpg', thumb: 'fotos/t/28.jpg', alt: "Conejo y dibujos infantiles en la pierna" }
+  ]
 };
 
 /* ---------- WhatsApp ---------- */
@@ -824,22 +850,23 @@ document.querySelectorAll('[data-wa]').forEach(a => {
 });
 
 /* ---------- Fotos de fondo (se activan solas si existen en la carpeta fotos/) ---------- */
-const FOTOS = { hero: ['fotos/hero.jpg', 'fotos/hero-2.jpg', 'fotos/hero-3.jpg'], estudio: 'fotos/estudio.jpg', menu: 'fotos/menu.jpg' };
+const FOTOS = { estudio: 'fotos/estudio.jpg', menu: 'fotos/menu.jpg' };
 function conFoto(src, ok){ const i = new Image(); i.onload = () => ok(src); i.src = src; }
-(function(){
-  const caja = document.getElementById('foto-hero'), pases = [];
-  FOTOS.hero.forEach(src => conFoto(src, ok => {
-    const d = document.createElement('div'); d.className = 'pase'; d.style.backgroundImage = 'url(' + ok + ')';
-    caja.appendChild(d); pases.push(d);
-    if (pases.length === 1) requestAnimationFrame(() => d.classList.add('on'));
-    if (pases.length === 2 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      let i = 0;
-      setInterval(() => { pases[i].classList.remove('on'); i = (i + 1) % pases.length; pases[i].classList.add('on'); }, 6500);
-    }
-  }));
-})();
 conFoto(FOTOS.menu, src => { const m = document.getElementById('menu'); m.style.setProperty('--foto-menu', 'url(' + src + ')'); m.classList.add('con-foto'); });
 conFoto(FOTOS.estudio, src => { const e = document.getElementById('foto-estudio'); e.style.backgroundImage = 'url(' + src + ')'; e.classList.add('con-foto'); });
+
+/* ---------- Cinta de fotos de la portada ---------- */
+(function(){
+  const c = document.getElementById('cinta'); if (!c || !ESTUDIO.galeria.length) return;
+  const fs = ESTUDIO.galeria.slice(0, 12);
+  let h = '';
+  for (let k = 0; k < 3; k++) {
+    const col = fs.filter((_, i) => i % 3 === k);
+    const img = f => '<img src="' + (f.thumb || f.src) + '" alt="" decoding="async">';
+    h += '<div class="col">' + col.map(img).join('') + col.map(img).join('') + '</div>';
+  }
+  c.innerHTML = h;
+})();
 
 /* ---------- Año ---------- */
 document.getElementById('anio').textContent = new Date().getFullYear();
@@ -888,15 +915,15 @@ const ICONOS = {
   cover: '<g fill="none" stroke="#c9a24b" stroke-width="1.4" stroke-linecap="round"><path d="M8 50c14-2 24-12 30-38" /><path d="M20 44c-5-4-5-9-2-13 5 2 6 8 2 13zM27 34c-3-6-1-10 4-12 2 5 0 10-4 12zM33 22c-2-5 0-8 5-9 1 4-1 8-5 9z"/><path d="M6 58h52" stroke="#e8cd8a" stroke-dasharray="2 4"/></g>'
 };
 const ESTILOS = [
-  ['Fine line', 'fine', 'Líneas muy finas y delicadas, para diseños ligeros y elegantes.'],
-  ['Ornamental y mandalas', 'orna', 'Diseños simétricos y decorativos, con mucho detalle y un trazo limpio.'],
-  ['Japonés', 'japo', 'Motivos como lotos, dragones o kodamas, con la fuerza del estilo oriental.'],
-  ['Black & grey', 'bg', 'Sombras en negro y gris, con degradados limpios y mucho volumen.'],
-  ['Blackwork', 'black', 'Negro sólido, contraste fuerte y diseños con mucho carácter.'],
-  ['Cubrir cicatrices', 'cover', 'Un diseño pensado para taparlas o integrarlas en el tatuaje. Cuéntanos tu caso por WhatsApp.']
+  ['Realismo', 'real', 'Retratos y animales en black & grey, con volumen, sombras suaves y mucho detalle.', 'bg'],
+  ['Retratos de mascotas', 'mascotas', 'A tu perro, a tu gato o a quien más quieres, con el parecido de la foto.', 'bg'],
+  ['Color', 'color', 'Diseños con color vivo y degradados, desde animales hasta ilustraciones.', 'orna'],
+  ['Ornamental y mandalas', 'orna', 'Diseños simétricos y decorativos, con mucho detalle y un trazo limpio.', 'orna'],
+  ['Fine line', 'fine', 'Líneas muy finas y delicadas, para flores, ramas y diseños ligeros.', 'fine'],
+  ['Neotradicional', 'neo', 'Trazo marcado, colores intensos y motivos con carácter, como búhos o dragones.', 'black']
 ];
-document.getElementById('estilos-lista').innerHTML = ESTILOS.map(([n, k, d]) =>
-  '<article class="estilo" data-foto="fotos/estilo-' + k + '.jpg"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">' + ICONOS[k] + '</svg><h3>' + n + '</h3><p>' + d + '</p></article>'
+document.getElementById('estilos-lista').innerHTML = ESTILOS.map(([n, k, d, ic]) =>
+  '<article class="estilo" data-foto="fotos/estilo-' + k + '.jpg"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">' + ICONOS[ic] + '</svg><h3>' + n + '</h3><p>' + d + '</p></article>'
 ).join('');
 
 document.querySelectorAll('.estilo[data-foto]').forEach(c => conFoto(c.dataset.foto, src => { c.style.setProperty('--foto', 'url(' + src + ')'); c.classList.add('con-foto'); }));
@@ -905,19 +932,21 @@ document.querySelectorAll('.estilo[data-foto]').forEach(c => conFoto(c.dataset.f
 const caja = document.getElementById('galeria-caja');
 const fotos = ESTUDIO.galeria;
 if (fotos.length) {
-  caja.innerHTML = '<div class="rejilla-galeria">' + fotos.map((f, i) =>
-    '<button class="foto" data-i="' + i + '" aria-label="Ampliar foto ' + (i + 1) + '"><img loading="lazy" decoding="async" src="' + f.src + '" alt="' + (f.alt || 'Tatuaje de Gato Santo Tattoo') + '"></button>'
+  caja.innerHTML = '<div class="rejilla-galeria" id="rejilla">' + fotos.map((f, i) =>
+    '<button class="foto' + (i >= 14 ? ' extra' : '') + '" data-i="' + i + '" aria-label="Ampliar: ' + (f.alt || 'tatuaje') + '"><img loading="lazy" decoding="async" src="' + (i % 9 === 0 ? f.src : (f.thumb || f.src)) + '" alt="' + (f.alt || 'Tatuaje de Gato Santo Tattoo') + '"></button>'
   ).join('') + '</div>' +
-  '<p style="margin-top:2rem"><a class="btn btn-linea" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Más trabajos en Instagram</a></p>';
+  (fotos.length > 14 ? '<p class="mas"><button class="btn btn-wa" id="ver-mas">Ver más trabajos</button></p>' : '') +
+  '<p style="margin-top:1rem;text-align:center"><a class="btn btn-linea" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Más trabajos en Instagram</a></p>';
 } else {
-  document.getElementById('galeria-pista').textContent = 'Los tatuajes del estudio, uno a uno, en Instagram.';
-  caja.innerHTML =
+    caja.innerHTML =
     '<div class="tarjeta-ig"><svg aria-hidden="true"><use href="#i-ig"/></svg>' +
     '<h3>Los trabajos más recientes, en Instagram</h3>' +
     '<p>En el Instagram del estudio puedes ver los tatuajes, los estilos que se trabajan y encontrar ideas para el tuyo.</p>' +
     '<span class="arroba">@estherlimonestattoo</span>' +
     '<a class="btn btn-wa" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Ver trabajos en Instagram</a></div>';
 }
+const vm = document.getElementById('ver-mas');
+if (vm) vm.addEventListener('click', () => { document.getElementById('rejilla').classList.add('todas'); vm.parentElement.remove(); });
 const visor = document.getElementById('visor');
 const vImg = document.getElementById('visor-img');
 const vPie = document.getElementById('visor-pie');
