@@ -1,0 +1,10 @@
+Fotos de la web (se activan solas al guardarlas aquí, sin tocar el código):
+
+  hero.jpg     Foto grande de la portada (horizontal, mínimo 1920 px de ancho)
+  estudio.jpg  Foto de la sección "El estudio" (vertical, mínimo 1000 px de ancho)
+
+Galería de trabajos: guarda las fotos aquí (trabajo-01.jpg, trabajo-02.jpg...) y
+añádelas en index.html, dentro de "galeria: []", así:
+  { src: 'fotos/trabajo-01.jpg', alt: 'Descripción corta del tatuaje' },
+
+Usa solo fotos reales del estudio o con licencia para usarlas. Nada de fotos generadas con IA.
