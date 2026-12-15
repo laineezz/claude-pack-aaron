@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gato Santo Tattoo · Estudio de tatuajes en Alcalá de Henares</title>
+<meta name="description" content="Gato Santo Tattoo, el estudio de tatuajes de Esther Limones en Alcalá de Henares. Acuarela, black & grey, blackwork, dotwork, geométricos y realistas. Pide tu cita por WhatsApp.">
+<meta name="theme-color" content="#0b0a08">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gato Santo Tattoo · Alcalá de Henares">
+<meta property="og:description" content="Tatuajes a medida con Esther Limones. Pide tu cita por WhatsApp.">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a08'/%3E%3Cpath d='M16 36c0-9 4-14 7-16l-2-9 9 6h4l9-6-2 9c3 2 7 7 7 16 0 9-8 14-16 14s-16-5-16-14z' fill='none' stroke='%23c9a24b' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TattooParlor",
+  "name": "Gato Santo Tattoo",
+  "founder": { "@type": "Person", "name": "Esther Limones" },
+  "telephone": "+34647961432",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Río Sorbe, 2",
+    "postalCode": "28803",
+    "addressLocality": "Alcalá de Henares",
+    "addressRegion": "Madrid",
+    "addressCountry": "ES"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 40.4743696, "longitude": -3.3633838 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Wednesday", "Thursday", "Friday"],
+    "opens": "11:00", "closes": "20:00"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/estherlimonestattoo/",
+    "https://www.facebook.com/estherlimonestattoo/"
+  ]
+}
+</script>
+
+<style>
+/* ---------- Base ---------- */
+:root{
+  --negro:#0b0a08;
+  --carbon:#14120e;
+  --carbon-2:#1b1812;
+  --oro:#c9a24b;
+  --oro-claro:#e8cd8a;
+  --oro-oscuro:#8f6f27;
+  --hueso:#efe8d8;
+  --gris:#9c9484;
+  --linea:rgba(201,162,75,.28);
+  --wa:#25d366;
+  --titulos:'IM Fell English','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --texto:'Jost','Helvetica Neue',Arial,sans-serif;
+  --radio:4px;
+  --ancho:1120px;
+  --barra:68px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--negro);color:var(--hueso);
+  font-family:var(--texto);font-weight:300;font-size:1.0625rem;line-height:1.7;
+  padding-bottom:calc(var(--barra) + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulos);font-weight:400;line-height:1.1;margin:0}
+p{margin:0 0 1em}
+:focus-visible{outline:2px solid var(--oro-claro);outline-offset:3px}
+::selection{background:var(--oro);color:var(--negro)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cont{width:min(100% - 2.5rem,var(--ancho));margin-inline:auto}
+section{padding:clamp(4.5rem,11vw,8rem) 0;position:relative;scroll-margin-top:64px}
+.alt{background:var(--carbon)}
+
+/* Títulos de sección */
+.tit{margin-bottom:clamp(2.2rem,5vw,3.5rem);max-width:34rem}
+.tit h2{text-wrap:balance;font-size:clamp(2.1rem,6.4vw,3.4rem);letter-spacing:.005em;color:var(--hueso)}
+.tit p{color:var(--gris);margin:1rem 0 0;font-size:1.05rem}
+.tit.centro{margin-inline:auto;text-align:center}
+.filete{display:flex;align-items:center;gap:.8rem;margin:1.1rem 0 0;color:var(--oro)}
+.filete::before,.filete::after{content:"";height:1px;width:3rem;background:var(--linea)}
+.filete svg{width:14px;height:14px}
+.tit.centro .filete{justify-content:center}
+.tit:not(.centro) .filete::before{display:none}
+
+/* Botones */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.65rem;
+  font:500 1rem/1 var(--texto);letter-spacing:.02em;text-decoration:none;cursor:pointer;
+  padding:1.05rem 1.7rem;border-radius:var(--radio);border:1px solid transparent;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
+  min-height:52px;
+}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:linear-gradient(180deg,var(--oro-claro),var(--oro) 55%,var(--oro-oscuro));color:#17120a;box-shadow:0 8px 28px -10px rgba(201,162,75,.65)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 34px -10px rgba(232,205,138,.7)}
+.btn-linea{border-color:var(--linea);color:var(--hueso);background:transparent}
+.btn-linea:hover{border-color:var(--oro);color:var(--oro-claro)}
+.btn-chico{padding:.75rem 1.2rem;min-height:44px;font-size:.95rem}
+
+/* ---------- Cabecera ---------- */
+.cab{
+  position:fixed;inset:0 0 auto 0;z-index:50;
+  transition:background .35s ease,border-color .35s ease,backdrop-filter .35s;
+  border-bottom:1px solid transparent;
+}
+.cab.fija{background:rgba(11,10,8,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--linea)}
+.cab .cont{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--titulos);font-size:1.35rem;color:var(--hueso)}
+.marca svg{width:34px;height:34px;--sw:9}
+.nav{display:none}
+.nav a{text-decoration:none;font-size:.95rem;color:var(--hueso);opacity:.82;padding:.5rem .1rem;position:relative;transition:opacity .2s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:1px;background:var(--oro);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover{opacity:1}
+.nav a:hover::after{transform:scaleX(1)}
+.cab .btn-chico{display:none}
+.burger{background:none;border:1px solid var(--linea);border-radius:var(--radio);width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:var(--hueso)}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:transform .3s,background .3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.menu{
+  position:fixed;inset:64px 0 0 0;z-index:49;background:rgba(11,10,8,.98);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;
+}
+.menu.abierto{opacity:1;visibility:visible}
+.menu a{font-family:var(--titulos);font-size:2rem;text-decoration:none;color:var(--hueso)}
+.menu .btn{font-family:var(--texto);font-size:1rem;margin-top:.6rem}
+
+/* ---------- Portada ---------- */
+.portada{
+  min-height:100svh;display:flex;align-items:center;padding:6.5rem 0 4rem;
+  background:
+    radial-gradient(60% 50% at 50% 28%,rgba(201,162,75,.16),transparent 70%),
+    radial-gradient(80% 60% at 50% 110%,rgba(201,162,75,.08),transparent 70%),
+    var(--negro);
+  overflow:hidden;
+}
+.portada .cont{display:grid;gap:1.4rem;justify-items:center;text-align:center}
+.gato{width:min(44vw,185px);aspect-ratio:1}
+.gato svg{width:100%;height:100%;overflow:visible}
+.gato .trazo{fill:none;stroke:var(--oro);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gato .fino{stroke-width:1;opacity:.55}
+.gato .ojo{fill:var(--oro)}
+.gato .dibuja{stroke-dasharray:1;stroke-dashoffset:1;animation:dibuja 2.6s cubic-bezier(.6,.1,.2,1) .25s forwards}
+.gato .aparece{opacity:0;animation:aparece 1.4s ease 1.9s forwards}
+.gato .gira{transform-origin:110px 110px;animation:gira 120s linear infinite}
+@keyframes dibuja{to{stroke-dashoffset:0}}
+@keyframes aparece{to{opacity:1}}
+@keyframes gira{to{transform:rotate(360deg)}}
+.portada h1{font-size:clamp(3.1rem,13.5vw,6.6rem);letter-spacing:.005em;color:var(--hueso);text-wrap:balance}
+.portada .lema{font-size:clamp(1.08rem,3.8vw,1.3rem);color:#d6ceba;max-width:30rem;margin:1.3rem auto 0}
+.portada .lema em{font-style:normal;color:var(--oro-claro)}
+.portada .acciones{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem;width:100%;max-width:340px;margin-inline:auto}
+.sello{
+  display:inline-flex;align-items:center;gap:.85rem;text-decoration:none;
+  border:1px solid var(--linea);border-radius:999px;padding:.55rem 1.15rem .55rem .6rem;
+  background:rgba(20,18,14,.7);margin-top:1.4rem;transition:border-color .25s,transform .25s;
+}
+.sello:hover{border-color:var(--oro);transform:translateY(-1px)}
+.sello .g{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.sello .g svg{width:20px;height:20px}
+.sello .tx{display:flex;flex-direction:column;line-height:1.25;text-align:left}
+.estrellas{color:var(--oro-claro);letter-spacing:.14em;font-size:.95rem}
+.sello small{font-size:.82rem;color:var(--gris)}
+.sello b{font-weight:500;color:var(--hueso)}
+.baja{position:absolute;left:50%;bottom:1.2rem;width:1px;height:38px;background:linear-gradient(var(--oro),transparent);opacity:.6;display:none}
+
+/* ---------- Estilos ---------- */
+.rejilla-estilos{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea)}
+.estilo{background:var(--negro);padding:1.9rem 1.6rem 2rem;display:grid;gap:.9rem;align-content:start;transition:background .35s}
+.estilo:hover{background:var(--carbon-2)}
+.estilo .ico{width:64px;height:64px}
+.estilo h3{font-size:1.65rem;color:var(--oro-claro)}
+.estilo p{margin:0;color:#c8c0ac;font-size:1rem}
+.estilos-pie{margin-top:2.2rem;display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.estilos-pie p{margin:0;color:var(--gris)}
+
+/* ---------- Galería ---------- */
+.rejilla-galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+.foto{padding:0;border:0;background:var(--carbon);cursor:zoom-in;position:relative;overflow:hidden;aspect-ratio:1;border-radius:var(--radio)}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .4s}
+.foto:hover img{transform:scale(1.05)}
+.foto::after{content:"";position:absolute;inset:0;border:1px solid transparent;transition:border-color .3s;pointer-events:none}
+.foto:hover::after{border-color:var(--oro)}
+.tarjeta-ig{
+  border:1px solid var(--linea);padding:clamp(2rem,6vw,4rem);display:grid;gap:1.4rem;justify-items:center;text-align:center;
+  background:radial-gradient(70% 90% at 50% 0%,rgba(201,162,75,.12),transparent 70%),var(--negro);
+}
+.tarjeta-ig>svg{width:42px;height:42px;color:var(--oro)}
+.tarjeta-ig h3{font-size:clamp(1.7rem,5vw,2.4rem)}
+.tarjeta-ig p{max-width:30rem;margin:0;color:#c8c0ac}
+.tarjeta-ig .arroba{font-family:var(--titulos);font-size:1.3rem;color:var(--oro-claro)}
+
+/* Visor */
+.visor{
+  border:0;padding:0;background:rgba(5,4,3,.96);color:var(--hueso);
+  width:100%;height:100%;max-width:none;max-height:none;
+}
+.visor::backdrop{background:rgba(5,4,3,.96)}
+.visor[open]{display:grid;place-items:center;animation:aparece-v .3s ease}
+@keyframes aparece-v{from{opacity:0}to{opacity:1}}
+.visor figure{margin:0;width:100%;height:100%;display:grid;grid-template-rows:1fr auto;padding:3.5rem 1rem 1.2rem;gap:1rem;touch-action:pan-y}
+.visor img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;min-height:0;border-radius:2px}
+.visor figcaption{text-align:center;color:var(--gris);font-size:.95rem}
+.visor button{
+  position:absolute;background:rgba(20,18,14,.8);border:1px solid var(--linea);color:var(--hueso);
+  width:48px;height:48px;border-radius:50%;cursor:pointer;display:grid;place-items:center;transition:border-color .2s,color .2s;
+}
+.visor button:hover{border-color:var(--oro);color:var(--oro-claro)}
+.visor button svg{width:20px;height:20px}
+.v-cerrar{top:.9rem;right:.9rem}
+.v-ant{left:.7rem;top:50%;transform:translateY(-50%)}
+.v-sig{right:.7rem;top:50%;transform:translateY(-50%)}
+
+/* ---------- Diseños y tarjetas regalo ---------- */
+.dos{display:grid;gap:1.4rem}
+.panel{border:1px solid var(--linea);padding:clamp(1.8rem,5vw,2.8rem);background:var(--negro);display:grid;gap:1rem;align-content:start}
+.panel h3{font-size:clamp(1.8rem,5vw,2.3rem)}
+.panel p{color:#c8c0ac;margin:0}
+.panel ul{margin:.2rem 0 .6rem;padding:0;list-style:none;display:grid;gap:.55rem}
+.panel li{display:flex;gap:.7rem;color:#d6ceba}
+.panel li::before{content:"";width:6px;height:6px;margin-top:.62rem;flex:none;background:var(--oro);transform:rotate(45deg)}
+.panel .btn{justify-self:start;margin-top:.5rem}
+.regalo{
+  aspect-ratio:1.62;border-radius:10px;padding:1.4rem 1.5rem;display:flex;flex-direction:column;justify-content:space-between;
+  background:
+    radial-gradient(120% 120% at 100% 0%,rgba(232,205,138,.35),transparent 55%),
+    linear-gradient(135deg,#2a2314,#14110a 60%,#201a0e);
+  border:1px solid var(--oro-oscuro);box-shadow:0 24px 50px -24px rgba(201,162,75,.5),inset 0 0 0 5px rgba(11,10,8,.55),inset 0 0 0 6px var(--linea);
+  position:relative;overflow:hidden;margin-bottom:.4rem;max-width:380px;
+}
+.regalo .nombre{font-family:var(--titulos);font-size:1.7rem;color:var(--oro-claro);line-height:1}
+.regalo .sub{font-size:.95rem;color:#d6ceba}
+.regalo svg{position:absolute;right:-18px;bottom:-24px;width:150px;opacity:.28}
+.regalo svg{color:var(--oro-claro);--sw:2}
+
+/* ---------- Sobre Esther ---------- */
+.sobre{display:grid;gap:2.4rem}
+.retrato{
+  border:1px solid var(--linea);aspect-ratio:4/5;max-width:420px;width:100%;position:relative;overflow:hidden;
+  background:radial-gradient(80% 60% at 50% 30%,rgba(201,162,75,.18),transparent 70%),var(--negro);
+  display:grid;place-items:center;
+}
+.retrato::before{content:"";position:absolute;inset:12px;border:1px solid var(--linea)}
+.retrato .gato{width:62%}
+.retrato .gato svg{--sw:2.4}
+.retrato .firma{position:absolute;bottom:1.7rem;left:0;right:0;text-align:center;font-family:var(--titulos);font-size:1.5rem;color:var(--oro-claro)}
+.sobre .texto p{color:#d6ceba;max-width:36rem}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:2rem}
+.cifra{background:var(--carbon);padding:1.3rem .6rem;text-align:center}
+.cifra b{display:block;font-family:var(--titulos);font-weight:400;font-size:clamp(1.9rem,7vw,2.8rem);color:var(--oro-claro);line-height:1}
+.cifra span{display:block;font-size:.88rem;color:var(--gris);margin-top:.5rem;line-height:1.35}
+
+/* ---------- Reseñas ---------- */
+.resenas{display:grid;gap:1.4rem}
+.res{border:1px solid var(--linea);padding:clamp(1.8rem,5vw,2.8rem);display:grid;gap:1rem;justify-items:start;background:var(--negro)}
+.res .gran{font-family:var(--titulos);font-size:clamp(2.6rem,9vw,4rem);color:var(--oro-claro);line-height:1}
+.res h3{font-size:1.7rem}
+.res p{color:#c8c0ac;margin:0}
+.res .estrellas{font-size:1.15rem}
+
+/* ---------- Cómo reservar ---------- */
+.reservar{display:grid;gap:3rem}
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:paso}
+.pasos li{display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;padding:1.5rem 0;border-top:1px solid var(--linea);counter-increment:paso}
+.pasos li:last-child{border-bottom:1px solid var(--linea)}
+.pasos li::before{content:counter(paso);font-family:var(--titulos);font-size:2.6rem;line-height:1;color:var(--oro)}
+.pasos h3{font-size:1.5rem;margin-bottom:.35rem}
+.pasos p{margin:0;color:#c8c0ac;font-size:1rem}
+form{display:grid;gap:1.1rem;border:1px solid var(--linea);padding:clamp(1.5rem,5vw,2.4rem);background:var(--carbon)}
+form h3{font-size:1.8rem}
+.campo{display:grid;gap:.45rem}
+.fila{display:grid;gap:1.1rem}
+label,legend{font-size:.92rem;color:var(--oro-claro);font-weight:400;padding:0}
+input,select,textarea{
+  width:100%;background:var(--negro);color:var(--hueso);font:300 1rem/1.4 var(--texto);
+  border:1px solid rgba(201,162,75,.35);border-radius:var(--radio);padding:.9rem 1rem;min-height:50px;
+  transition:border-color .2s,box-shadow .2s;
+}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--oro) 50%),linear-gradient(135deg,var(--oro) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:2.4rem}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#6f695c}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--oro-claro);box-shadow:0 0 0 3px rgba(201,162,75,.18)}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:.55rem}
+.opciones{display:flex;gap:.6rem;flex-wrap:wrap}
+.opciones label{position:relative;color:var(--hueso);cursor:pointer}
+.opciones input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.opciones span{display:inline-block;padding:.65rem 1.1rem;border:1px solid rgba(201,162,75,.35);border-radius:999px;font-size:.95rem;transition:all .2s}
+.opciones input:checked+span{background:var(--oro);border-color:var(--oro);color:#17120a;font-weight:500}
+.opciones input:focus-visible+span{outline:2px solid var(--oro-claro);outline-offset:2px}
+form .btn{width:100%}
+.nota{font-size:.88rem;color:var(--gris);margin:0}
+.error{color:#e9a08f;font-size:.88rem;margin:0;min-height:0}
+
+/* ---------- Preguntas ---------- */
+.faq{max-width:46rem;margin-inline:auto;border-top:1px solid var(--linea)}
+details{border-bottom:1px solid var(--linea)}
+summary{list-style:none;cursor:pointer;padding:1.35rem 0;display:flex;justify-content:space-between;align-items:center;gap:1.2rem;font-family:var(--titulos);font-size:clamp(1.25rem,4vw,1.5rem);line-height:1.25;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--texto);font-weight:200;font-size:1.8rem;color:var(--oro);transition:transform .3s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details .resp{padding:0 0 1.5rem;color:#c8c0ac;max-width:38rem}
+details .resp p:last-child{margin:0}
+
+/* ---------- Ubicación ---------- */
+.ubica{display:grid;gap:2rem}
+.datos{display:grid;gap:1.6rem;align-content:start}
+.dato h3{font-size:1.4rem;color:var(--oro-claro);margin-bottom:.4rem}
+.dato p,.dato address{margin:0;font-style:normal;color:#d6ceba}
+.horas{display:grid;grid-template-columns:auto 1fr;gap:.2rem 1.6rem;margin:0;max-width:22rem}
+.horas dt{color:#d6ceba}.horas dd{margin:0;text-align:right;color:var(--hueso)}
+.horas .cerrado{color:var(--gris)}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem}
+.mapa{border:1px solid var(--linea);min-height:340px;background:var(--carbon);position:relative}
+.mapa .alt-mapa{position:absolute;inset:0;display:grid;place-items:center;color:var(--oro-claro);text-decoration:none;text-align:center;padding:1rem}
+.mapa iframe{position:absolute;z-index:1;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) sepia(.35) hue-rotate(5deg)}
+.redes{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* ---------- Pie ---------- */
+footer{border-top:1px solid var(--linea);padding:2.6rem 0 2.2rem;text-align:center;background:var(--negro)}
+footer .marca{justify-content:center;margin-bottom:.9rem}
+footer p{margin:.2rem 0;color:var(--gris);font-size:.92rem}
+footer a{color:var(--oro-claro);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* ---------- WhatsApp fijo ---------- */
+.barra-wa{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;align-items:center;
+  padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));
+  background:rgba(11,10,8,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--linea);
+}
+.barra-wa .btn{flex:1;min-height:48px;padding:.8rem 1rem}
+.barra-wa .llama{flex:none;width:48px;height:48px;border:1px solid var(--linea);border-radius:var(--radio);display:grid;place-items:center;color:var(--oro-claro);text-decoration:none}
+.barra-wa .llama svg{width:20px;height:20px}
+.flota{display:none}
+
+/* ---------- Aparición suave al hacer scroll ---------- */
+.js .rev{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rev.ve{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rev{opacity:1;transform:none;transition:none}
+  .gato .dibuja{animation:none;stroke-dashoffset:0}
+  .gato .aparece{animation:none;opacity:1}
+  .gato .gira{animation:none}
+  *{transition-duration:.01ms!important}
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width:640px){
+  .rejilla-galeria{grid-template-columns:repeat(3,1fr);gap:.8rem}
+  .rejilla-estilos{grid-template-columns:repeat(2,1fr)}
+  .fila{grid-template-columns:1fr 1fr}
+  .portada .acciones{flex-direction:row;max-width:none;justify-content:center}
+  .cifra span{font-size:.95rem}
+}
+
+/* ---------- Escritorio ---------- */
+@media (min-width:960px){
+  body{padding-bottom:0;font-size:1.125rem}
+  .barra-wa{display:none}
+  .flota{
+    display:grid;place-items:center;position:fixed;right:1.6rem;bottom:1.6rem;z-index:60;width:62px;height:62px;border-radius:50%;
+    background:var(--wa);color:#fff;box-shadow:0 12px 30px -8px rgba(0,0,0,.7);transition:transform .25s;
+  }
+  .flota:hover{transform:scale(1.07)}
+  .flota svg{width:32px;height:32px}
+  .nav{display:flex;gap:1.9rem}
+  .cab .btn-chico{display:inline-flex}
+  .burger,.menu{display:none}
+  .portada .cont{grid-template-columns:1.15fr .85fr;justify-items:stretch;text-align:left;gap:3rem;align-items:center}
+  .portada .gato{order:2;width:min(100%,430px);justify-self:center}
+  .portada .lema{margin-left:0}
+  .portada .acciones{justify-content:flex-start;margin-left:0}
+  .baja{display:block}
+  .rejilla-estilos{grid-template-columns:repeat(3,1fr)}
+  .rejilla-galeria{grid-template-columns:repeat(4,1fr)}
+  .foto:nth-child(7n+1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .dos{grid-template-columns:1fr 1fr;gap:1.8rem}
+  .sobre{grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:center}
+  .resenas{grid-template-columns:1fr 1fr;gap:1.8rem}
+  .reservar{grid-template-columns:.85fr 1.15fr;gap:5rem;align-items:start}
+  .ubica{grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:stretch}
+  .mapa{min-height:480px}
+  .v-ant{left:2rem}.v-sig{right:2rem}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- ======= Símbolos reutilizables ======= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.42"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="i-izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-rombo" viewBox="0 0 14 14"><path fill="currentColor" d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></symbol>
+  <!-- Gato con aureola (marca) -->
+  <symbol id="marca" viewBox="0 0 220 220">
+    <g fill="none" stroke="currentColor" style="stroke-width:var(--sw,7)" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="110" cy="24" rx="36" ry="8"/>
+      <path d="M62 124C62 96 72 76 84 66L78 36l28 20q4-1.5 8 0l28-20-6 30c12 10 22 30 22 58 0 28-20 46-48 46s-48-18-48-46z"/>
+      <path d="M86 112q8-8 16 0q-8 6-16 0M118 112q8-8 16 0q-8 6-16 0M105 130h10l-5 7zM110 137v7M110 144q-6 6-12 2M110 144q6 6 12 2"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ======= Cabecera ======= -->
+<header class="cab" id="cab">
+  <div class="cont">
+    <a class="marca" href="#inicio" aria-label="Gato Santo Tattoo, inicio">
+      <svg style="color:var(--oro)" aria-hidden="true"><use href="#marca"/></svg>
+      Gato Santo
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#estilos">Estilos</a>
+      <a href="#galeria">Trabajos</a>
+      <a href="#regalo">Regalos</a>
+      <a href="#esther">Esther</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#ubicacion">Dónde estamos</a>
+    </nav>
+    <a class="btn btn-wa btn-chico" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo.">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cita
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú"><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu">
+  <a href="#estilos">Estilos</a>
+  <a href="#galeria">Trabajos</a>
+  <a href="#regalo">Regalos</a>
+  <a href="#esther">Esther</a>
+  <a href="#reservar">Reservar</a>
+  <a href="#ubicacion">Dónde estamos</a>
+  <a class="btn btn-wa" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cita por WhatsApp</a>
+</div>
+
+<main>
+<!-- ======= Portada ======= -->
+<section class="portada" id="inicio" style="padding-top:6.5rem">
+  <div class="cont">
+    <div class="gato" aria-hidden="true">
+      <svg viewBox="0 0 220 220">
+        <g class="gira aparece fino">
+          <circle class="trazo fino" cx="110" cy="110" r="106"/>
+          <circle class="trazo fino" cx="110" cy="110" r="98" stroke-dasharray="1 7"/>
+        </g>
+        <g class="aparece">
+          <path class="trazo fino" d="M110 2v10M110 208v10M2 110h10M208 110h10M34 34l7 7M179 179l7 7M186 34l-7 7M41 179l-7 7"/>
+        </g>
+        <ellipse class="trazo dibuja" pathLength="1" cx="110" cy="24" rx="36" ry="8"/>
+        <path class="trazo dibuja" pathLength="1" d="M62 124C62 96 72 76 84 66L78 36l28 20q4-1.5 8 0l28-20-6 30c12 10 22 30 22 58 0 28-20 46-48 46s-48-18-48-46z"/>
+        <path class="trazo dibuja" pathLength="1" d="M86 112q8-8 16 0q-8 6-16 0M118 112q8-8 16 0q-8 6-16 0"/>
+        <path class="trazo dibuja" pathLength="1" d="M105 130h10l-5 7zM110 137v7M110 144q-6 6-12 2M110 144q6 6 12 2"/>
+        <path class="trazo fino dibuja" pathLength="1" d="M70 134L36 127M70 142L36 148M150 134l34-7M150 142l34 6"/>
+        <path class="trazo fino dibuja" pathLength="1" d="M89 50l3 12M131 50l-3 12"/>
+        <g class="aparece"><ellipse class="ojo" cx="94" cy="113" rx="1.8" ry="3.2"/><ellipse class="ojo" cx="126" cy="113" rx="1.8" ry="3.2"/></g>
+      </svg>
+    </div>
+    <div>
+      <h1>Gato Santo Tattoo</h1>
+      <p class="lema">Tatuajes a medida en Alcalá de Henares, de la mano de <em>Esther Limones</em>. Cuéntale tu idea y pide tu cita por WhatsApp.</p>
+      <div class="acciones">
+        <a class="btn btn-wa" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo.">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cita por WhatsApp
+        </a>
+        <a class="btn btn-linea" href="#galeria">Ver trabajos</a>
+      </div>
+      <a class="sello" id="sello" href="https://search.google.com/local/reviews?placeid=ChIJW04cVUdJQg0R1tEdxkxj4Po" target="_blank" rel="noopener" aria-label="Ver las opiniones de Gato Santo Tattoo en Google">
+        <span class="g" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.5-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        </span>
+        <span class="tx">
+          <span class="estrellas" aria-hidden="true">★★★★★</span>
+          <small id="sello-txt"><b>Opiniones</b> en Google</small>
+        </span>
+      </a>
+    </div>
+  </div>
+  <span class="baja" aria-hidden="true"></span>
+</section>
+
+<!-- ======= Estilos ======= -->
+<section class="alt" id="estilos">
+  <div class="cont">
+    <div class="tit rev">
+      <h2>Estilos que trabaja Esther</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+      <p>Seis maneras de llevar tu idea a la piel. Si dudas cuál te va mejor, lo hablamos por WhatsApp.</p>
+    </div>
+    <div class="rejilla-estilos rev" id="estilos-lista"></div>
+    <div class="estilos-pie rev">
+      <p>¿Tienes una idea que mezcla estilos? Cuéntala y la miramos juntas.</p>
+      <a class="btn btn-linea" href="#" data-wa="Hola Esther, tengo una idea de tatuaje y no sé qué estilo me conviene. ¿Me ayudas?">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Consultar mi idea
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Galería ======= -->
+<section id="galeria">
+  <div class="cont">
+    <div class="tit rev">
+      <h2>Trabajos</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+      <p>Toca una foto para verla grande.</p>
+    </div>
+    <div class="rev" id="galeria-caja"></div>
+  </div>
+</section>
+
+<dialog class="visor" id="visor" aria-label="Visor de fotos">
+  <figure>
+    <img id="visor-img" alt="">
+    <figcaption id="visor-pie"></figcaption>
+  </figure>
+  <button class="v-cerrar" id="v-cerrar" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+  <button class="v-ant" id="v-ant" aria-label="Foto anterior"><svg><use href="#i-izq"/></svg></button>
+  <button class="v-sig" id="v-sig" aria-label="Foto siguiente"><svg><use href="#i-der"/></svg></button>
+</dialog>
+
+<!-- ======= Diseños y regalo ======= -->
+<section class="alt" id="regalo">
+  <div class="cont">
+    <div class="tit rev">
+      <h2>Diseños disponibles y tarjetas regalo</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+    </div>
+    <div class="dos">
+      <article class="panel rev">
+        <h3>Diseños disponibles</h3>
+        <p>¿Prefieres elegir un diseño que ya esté listo? Pregúntale a Esther cuáles tiene disponibles ahora mismo.</p>
+        <ul>
+          <li>Diseños disponibles: consulta por WhatsApp.</li>
+          <li>Precio según tamaño y zona: consulta por WhatsApp.</li>
+        </ul>
+        <a class="btn btn-wa" href="#" data-wa="Hola Esther, ¿qué diseños tienes disponibles ahora mismo?">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Ver diseños disponibles
+        </a>
+      </article>
+      <article class="panel rev">
+        <div class="regalo" aria-hidden="true">
+          <span class="nombre">Gato Santo<br>Tattoo</span>
+          <span class="sub">Tarjeta regalo</span>
+          <svg viewBox="0 0 220 220"><use href="#marca"/></svg>
+        </div>
+        <h3>Tarjetas regalo</h3>
+        <p>Regala un tatuaje a quien tú quieras y que sea esa persona quien elija el diseño. Cómo funciona y cuánto cuesta: consulta por WhatsApp.</p>
+        <a class="btn btn-linea" href="#" data-wa="Hola Esther, me gustaría regalar una tarjeta de Gato Santo Tattoo. ¿Cómo funciona?">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Preguntar por la tarjeta
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Sobre Esther ======= -->
+<section id="esther">
+  <div class="cont sobre">
+    <div class="retrato rev" aria-hidden="true">
+      <div class="gato"><svg viewBox="0 0 220 220" style="color:var(--oro)"><use href="#marca"/></svg></div>
+      <span class="firma">Esther Limones</span>
+    </div>
+    <div class="texto rev">
+      <div class="tit" style="margin-bottom:1.6rem">
+        <h2>Sobre Esther</h2>
+        <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+      </div>
+      <p>Esther Limones es la tatuadora al frente de Gato Santo Tattoo, un estudio de Alcalá de Henares donde cada tatuaje se prepara a medida y con cita previa.</p>
+      <p>Si tienes una idea, cuéntasela: lo que quieres, dónde lo quieres y qué estilo te gusta. A partir de ahí se prepara tu tatuaje.</p>
+      <p>Puedes ver su trabajo día a día en Instagram, en <a href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener" style="color:var(--oro-claro)">@estherlimonestattoo</a>.</p>
+      <div class="cifras">
+        <div class="cifra"><b>6</b><span>estilos de tatuaje</span></div>
+        <div class="cifra"><b>3</b><span>días de estudio abierto a la semana</span></div>
+        <div class="cifra"><b>96%</b><span>de recomendación en Facebook</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Reseñas ======= -->
+<section class="alt" id="resenas">
+  <div class="cont">
+    <div class="tit centro rev">
+      <h2>Lo que dicen de Esther</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+      <p>Las opiniones reales están donde las dejan sus clientes. Léelas tal como se publicaron.</p>
+    </div>
+    <div class="resenas">
+      <article class="res rev">
+        <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.5-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        <h3>Opiniones en Google</h3>
+        <span class="estrellas" aria-hidden="true">★★★★★</span>
+        <p id="res-google-txt">Mira la nota y todas las reseñas de Gato Santo Tattoo en Google.</p>
+        <a class="btn btn-wa" href="https://search.google.com/local/reviews?placeid=ChIJW04cVUdJQg0R1tEdxkxj4Po" target="_blank" rel="noopener">Ver reseñas en Google</a>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJW04cVUdJQg0R1tEdxkxj4Po" target="_blank" rel="noopener" style="color:var(--oro-claro)">¿Ya te tatuaste aquí? Deja tu opinión</a>
+      </article>
+      <article class="res rev">
+        <span class="gran">96%</span>
+        <h3>Lo recomienda en Facebook</h3>
+        <p>Así lo valoran quienes han opinado en la página del estudio.</p>
+        <a class="btn btn-linea" href="https://www.facebook.com/estherlimonestattoo/" target="_blank" rel="noopener">Ver opiniones en Facebook</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Cómo reservar ======= -->
+<section id="reservar">
+  <div class="cont reservar">
+    <div class="rev">
+      <div class="tit">
+        <h2>Cómo reservar tu cita</h2>
+        <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+        <p>Se trabaja solo con cita previa. Son tres pasos y empiezan por un mensaje.</p>
+      </div>
+      <ol class="pasos">
+        <li><div><h3>Cuéntanos tu idea</h3><p>Rellena el formulario o escribe por WhatsApp con tu idea, la zona y el tamaño. Si tienes fotos de referencia, adjúntalas.</p></div></li>
+        <li><div><h3>Hablamos del diseño</h3><p>Esther te responde, te cuenta qué estilo encaja mejor y te da el presupuesto de tu tatuaje.</p></div></li>
+        <li><div><h3>Eliges día y hora</h3><p>Acordáis la fecha de tu cita y listo. Solo queda venir al estudio en Alcalá de Henares.</p></div></li>
+      </ol>
+    </div>
+
+    <form id="form" class="rev" novalidate>
+      <h3>Pide tu cita</h3>
+      <div class="campo">
+        <label for="f-nombre">Tu nombre</label>
+        <input id="f-nombre" name="nombre" autocomplete="given-name" placeholder="Cómo te llamas" required>
+      </div>
+      <div class="campo">
+        <label for="f-idea">¿Qué te quieres tatuar?</label>
+        <textarea id="f-idea" name="idea" placeholder="Cuéntame tu idea con tus palabras" required></textarea>
+      </div>
+      <div class="fila">
+        <div class="campo">
+          <label for="f-zona">Zona del cuerpo</label>
+          <select id="f-zona" name="zona">
+            <option value="">Aún no lo sé</option>
+            <option>Brazo</option><option>Antebrazo</option><option>Hombro</option><option>Pecho</option>
+            <option>Costillas</option><option>Espalda</option><option>Pierna</option><option>Muslo</option>
+            <option>Gemelo</option><option>Tobillo o pie</option><option>Mano o dedos</option><option>Cuello</option><option>Otra zona</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="f-tam">Tamaño aproximado</label>
+          <input id="f-tam" name="tam" placeholder="Por ejemplo, 10 cm">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="f-estilo">Estilo</label>
+        <select id="f-estilo" name="estilo">
+          <option value="">No lo sé, que me aconseje</option>
+          <option>Acuarela</option><option>Black & grey</option><option>Blackwork</option>
+          <option>Dotwork</option><option>Geométrico</option><option>Realista</option>
+        </select>
+      </div>
+      <fieldset>
+        <legend>¿Es tu primer tatuaje?</legend>
+        <div class="opciones">
+          <label><input type="radio" name="primero" value="Sí, es mi primer tatuaje"><span>Sí</span></label>
+          <label><input type="radio" name="primero" value="No, ya tengo tatuajes"><span>No</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Día que mejor te va</legend>
+        <div class="opciones">
+          <label><input type="radio" name="dia" value="miércoles"><span>Miércoles</span></label>
+          <label><input type="radio" name="dia" value="jueves"><span>Jueves</span></label>
+          <label><input type="radio" name="dia" value="viernes"><span>Viernes</span></label>
+          <label><input type="radio" name="dia" value="" checked><span>Me da igual</span></label>
+        </div>
+      </fieldset>
+      <p class="error" id="f-error" role="alert"></p>
+      <button class="btn btn-wa" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+      <p class="nota">Se abrirá WhatsApp con el mensaje ya escrito. Podrás añadir fotos de referencia antes de enviarlo.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ======= Preguntas ======= -->
+<section class="alt" id="preguntas">
+  <div class="cont">
+    <div class="tit centro rev">
+      <h2>Preguntas frecuentes</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+    </div>
+    <div class="faq rev">
+      <details>
+        <summary>¿Hace falta pedir cita?</summary>
+        <div class="resp"><p>Sí. El estudio trabaja con cita previa. Escribe por WhatsApp y acordáis el día y la hora.</p></div>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta un tatuaje?</summary>
+        <div class="resp"><p>Depende del tamaño, la zona y el estilo, así que no hay un precio fijo. Cuéntale tu idea a Esther por WhatsApp y te da el presupuesto.</p></div>
+      </details>
+      <details>
+        <summary>¿Puedo llevar mi propio diseño?</summary>
+        <div class="resp"><p>Claro. Envíale tu idea o tus fotos de referencia por WhatsApp y lo hablan antes de la cita.</p></div>
+      </details>
+      <details>
+        <summary>¿Y si no sé qué estilo elegir?</summary>
+        <div class="resp"><p>No te preocupes. Dile qué te gustaría y Esther te aconseja cuál va mejor con tu idea.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué días y a qué hora abrís?</summary>
+        <div class="resp"><p>De miércoles a viernes, de 11:00 a 20:00. Si necesitas otro día, pregunta por WhatsApp.</p></div>
+      </details>
+      <details>
+        <summary>¿Hacéis tarjetas regalo?</summary>
+        <div class="resp"><p>Pregunta por WhatsApp cómo funcionan y cuál es el importe.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Ubicación ======= -->
+<section id="ubicacion">
+  <div class="cont">
+    <div class="tit rev">
+      <h2>Dónde estamos</h2>
+      <div class="filete"><svg><use href="#i-rombo"/></svg></div>
+    </div>
+    <div class="ubica">
+      <div class="datos rev">
+        <div class="dato">
+          <h3>Dirección</h3>
+          <address>Calle Río Sorbe, 2<br>28803 Alcalá de Henares, Madrid</address>
+        </div>
+        <div class="dato">
+          <h3>Horario</h3>
+          <dl class="horas">
+            <dt>Lunes y martes</dt><dd class="cerrado">Cerrado</dd>
+            <dt>Miércoles a viernes</dt><dd>11:00 a 20:00</dd>
+            <dt>Sábado y domingo</dt><dd class="cerrado">Cerrado</dd>
+          </dl>
+        </div>
+        <div class="dato">
+          <h3>Contacto</h3>
+          <p><a href="tel:+34647961432" style="text-decoration:none">647 96 14 32</a></p>
+        </div>
+        <div class="botones">
+          <a class="btn btn-wa" href="https://www.google.com/maps/dir/?api=1&destination=Calle+R%C3%ADo+Sorbe+2%2C+28803+Alcal%C3%A1+de+Henares&destination_place_id=ChIJW04cVUdJQg0R1tEdxkxj4Po" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar
+          </a>
+          <a class="btn btn-linea" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo."><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </div>
+        <div class="redes">
+          <a class="btn btn-linea btn-chico" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+          <a class="btn btn-linea btn-chico" href="https://www.facebook.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
+        </div>
+      </div>
+      <div class="mapa rev">
+        <a class="alt-mapa" href="https://www.google.com/maps/place/?q=place_id:ChIJW04cVUdJQg0R1tEdxkxj4Po" target="_blank" rel="noopener">Abrir el mapa en Google Maps</a>
+        <iframe title="Mapa de Gato Santo Tattoo en Alcalá de Henares" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Calle+R%C3%ADo+Sorbe+2%2C+28803+Alcal%C3%A1+de+Henares&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cont">
+    <a class="marca" href="#inicio"><svg style="color:var(--oro)" aria-hidden="true"><use href="#marca"/></svg>Gato Santo Tattoo</a>
+    <p>Calle Río Sorbe, 2 · 28803 Alcalá de Henares</p>
+    <p><a href="tel:+34647961432">647 96 14 32</a> · <a href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener">@estherlimonestattoo</a></p>
+    <p>© <span id="anio"></span> Gato Santo Tattoo. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp fijo -->
+<div class="barra-wa">
+  <a class="btn btn-wa" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cita por WhatsApp</a>
+  <a class="llama" href="tel:+34647961432" aria-label="Llamar al estudio"><svg aria-hidden="true"><use href="#i-tel"/></svg></a>
+</div>
+<a class="flota" href="#" data-wa="Hola Esther, me gustaría pedir cita en Gato Santo Tattoo." aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script>
+/* =====================================================
+   DATOS DEL ESTUDIO: se cambian aquí y nada más.
+   ===================================================== */
+const ESTUDIO = {
+  whatsapp: '34647961432',   // número con prefijo, sin + ni espacios
+
+  // Nota de Google. Cuando la tengas, ponla aquí y el sello se actualiza solo.
+  // Ejemplo:  notaGoogle: '4,9', resenasGoogle: 120
+  notaGoogle: null,
+  resenasGoogle: null,
+
+  // Fotos de la galería. Pon aquí las fotos reales de Esther:
+  // { src: 'fotos/trabajo-01.jpg', alt: 'Descripción corta del tatuaje' }
+  galeria: []
+};
+
+/* ---------- WhatsApp ---------- */
+const waUrl = t => 'https://wa.me/' + ESTUDIO.whatsapp + '?text=' + encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = waUrl(a.dataset.wa);
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
+
+/* ---------- Año ---------- */
+document.getElementById('anio').textContent = new Date().getFullYear();
+
+/* ---------- Sello de Google ---------- */
+(function(){
+  if (!ESTUDIO.notaGoogle) return;
+  const n = ESTUDIO.resenasGoogle ? ' · ' + ESTUDIO.resenasGoogle + ' reseñas' : '';
+  document.getElementById('sello-txt').innerHTML = '<b>' + ESTUDIO.notaGoogle + '</b> en Google' + n;
+  document.getElementById('res-google-txt').textContent =
+    'Nota de ' + ESTUDIO.notaGoogle + ' en Google' + n.replace(' · ', ', con ') + '.';
+})();
+
+/* ---------- Cabecera y menú ---------- */
+const cab = document.getElementById('cab');
+const burger = document.getElementById('burger');
+const menu = document.getElementById('menu');
+const onScroll = () => cab.classList.toggle('fija', scrollY > 24);
+onScroll(); addEventListener('scroll', onScroll, {passive:true});
+function menuToggle(abrir){
+  burger.setAttribute('aria-expanded', abrir);
+  burger.setAttribute('aria-label', abrir ? 'Cerrar el menú' : 'Abrir el menú');
+  menu.classList.toggle('abierto', abrir);
+  document.body.style.overflow = abrir ? 'hidden' : '';
+}
+burger.addEventListener('click', () => menuToggle(burger.getAttribute('aria-expanded') !== 'true'));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menuToggle(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape') menuToggle(false); });
+
+/* ---------- Estilos ---------- */
+const dots = (() => {
+  let s = '';
+  for (let r = 0; r < 7; r++) for (let c = 0; c < 7; c++) {
+    const d = Math.hypot(c - 3, r - 3);
+    const rad = Math.max(0.5, 3.1 - d * 0.62);
+    s += '<circle cx="' + (6 + c * 8.7) + '" cy="' + (6 + r * 8.7) + '" r="' + rad.toFixed(2) + '"/>';
+  }
+  return s;
+})();
+const ICONOS = {
+  acuarela: '<defs><filter id="bl"><feGaussianBlur stdDeviation="3.2"/></filter></defs><g filter="url(#bl)"><circle cx="24" cy="26" r="15" fill="#c9a24b" opacity=".85"/><circle cx="40" cy="28" r="14" fill="#9b3b3b" opacity=".6"/><circle cx="32" cy="42" r="14" fill="#3f6d8c" opacity=".6"/></g><path d="M12 54c10-4 30 4 40-2" fill="none" stroke="#e8cd8a" stroke-width="1.2" stroke-linecap="round"/>',
+  bg: '<defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#efe8d8"/><stop offset=".5" stop-color="#8d887c"/><stop offset="1" stop-color="#1c1a16"/></linearGradient></defs><circle cx="32" cy="32" r="26" fill="url(#gg)" stroke="#c9a24b" stroke-width="1.4"/>',
+  black: '<circle cx="32" cy="32" r="26" fill="#050504" stroke="#c9a24b" stroke-width="1.4"/><path d="M32 6v52M6 32h52M14 14l36 36M50 14L14 50" stroke="#c9a24b" stroke-width="1" opacity=".6"/><circle cx="32" cy="32" r="10" fill="#c9a24b"/>',
+  dot: '<g fill="#e8cd8a">' + dots + '</g>',
+  geo: '<g fill="none" stroke="#c9a24b" stroke-width="1.4" stroke-linejoin="round"><path d="M32 4l24 14v28L32 60 8 46V18z"/><path d="M32 14l15 8.7v17.6L32 49 17 40.3V22.7z"/><path d="M32 4v10M56 18l-9 4.7M56 46l-9-5.7M32 60V49M8 46l9-5.7M8 18l9 4.7"/><circle cx="32" cy="32" r="4.5"/></g>',
+  real: '<g fill="none" stroke="#c9a24b" stroke-width="1.4" stroke-linecap="round"><path d="M3 32C12 17 22 11 32 11s20 6 29 21c-9 15-19 21-29 21S12 47 3 32z"/><circle cx="32" cy="32" r="12"/><circle cx="32" cy="32" r="5.5" fill="#c9a24b"/><path d="M27 27a7 7 0 0 1 5-2" stroke="#efe8d8"/></g>'
+};
+const ESTILOS = [
+  ['Acuarela', 'acuarela', 'Colores que se mezclan como pintura, con manchas suaves y trazos sueltos.'],
+  ['Black & grey', 'bg', 'Sombras en negro y gris, con degradados limpios y mucho volumen.'],
+  ['Blackwork', 'black', 'Negro sólido, contraste fuerte y diseños con mucho carácter.'],
+  ['Dotwork', 'dot', 'Imágenes hechas punto a punto, con texturas suaves y delicadas.'],
+  ['Geométricos', 'geo', 'Líneas y formas exactas: mandalas, patrones y figuras simétricas.'],
+  ['Realistas', 'real', 'Retratos, animales y objetos con el detalle fiel del original.']
+];
+document.getElementById('estilos-lista').innerHTML = ESTILOS.map(([n, k, d]) =>
+  '<article class="estilo"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">' + ICONOS[k] + '</svg><h3>' + n + '</h3><p>' + d + '</p></article>'
+).join('');
+
+/* ---------- Galería y visor ---------- */
+const caja = document.getElementById('galeria-caja');
+const fotos = ESTUDIO.galeria;
+if (fotos.length) {
+  caja.innerHTML = '<div class="rejilla-galeria">' + fotos.map((f, i) =>
+    '<button class="foto" data-i="' + i + '" aria-label="Ampliar foto ' + (i + 1) + '"><img loading="lazy" decoding="async" src="' + f.src + '" alt="' + (f.alt || 'Tatuaje de Esther Limones') + '"></button>'
+  ).join('') + '</div>' +
+  '<p style="margin-top:2rem"><a class="btn btn-linea" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Más trabajos en Instagram</a></p>';
+} else {
+  caja.innerHTML =
+    '<div class="tarjeta-ig"><svg aria-hidden="true"><use href="#i-ig"/></svg>' +
+    '<h3>Los trabajos más recientes, en Instagram</h3>' +
+    '<p>En el Instagram de Esther puedes ver sus tatuajes, los estilos que trabaja y encontrar ideas para el tuyo.</p>' +
+    '<span class="arroba">@estherlimonestattoo</span>' +
+    '<a class="btn btn-wa" href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Ver trabajos en Instagram</a></div>';
+}
+const visor = document.getElementById('visor');
+const vImg = document.getElementById('visor-img');
+const vPie = document.getElementById('visor-pie');
+let actual = 0;
+function mostrar(i){
+  actual = (i + fotos.length) % fotos.length;
+  vImg.src = fotos[actual].src;
+  vImg.alt = fotos[actual].alt || 'Tatuaje de Esther Limones';
+  vPie.textContent = (actual + 1) + ' de ' + fotos.length;
+}
+caja.addEventListener('click', e => {
+  const b = e.target.closest('.foto'); if (!b) return;
+  mostrar(+b.dataset.i);
+  visor.showModal();
+  document.body.style.overflow = 'hidden';
+});
+visor.addEventListener('close', () => { document.body.style.overflow = ''; });
+document.getElementById('v-cerrar').onclick = () => visor.close();
+document.getElementById('v-ant').onclick = () => mostrar(actual - 1);
+document.getElementById('v-sig').onclick = () => mostrar(actual + 1);
+visor.addEventListener('click', e => { if (e.target === visor) visor.close(); });
+visor.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') mostrar(actual - 1);
+  if (e.key === 'ArrowRight') mostrar(actual + 1);
+});
+let x0 = null;
+visor.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive:true});
+visor.addEventListener('touchend', e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0; x0 = null;
+  if (Math.abs(dx) > 50) mostrar(actual + (dx < 0 ? 1 : -1));
+});
+
+/* ---------- Formulario → WhatsApp ---------- */
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, v = n => (f.elements[n].value || '').trim();
+  const err = document.getElementById('f-error');
+  if (!v('nombre') || !v('idea')) {
+    err.textContent = 'Escribe tu nombre y qué te quieres tatuar para poder enviarlo.';
+    (v('nombre') ? f.elements.idea : f.elements.nombre).focus();
+    return;
+  }
+  err.textContent = '';
+  const l = ['Hola Esther, soy ' + v('nombre') + ' y me gustaría pedir cita en Gato Santo Tattoo.', '', 'Quiero tatuarme: ' + v('idea')];
+  if (v('zona')) l.push('Zona: ' + v('zona'));
+  if (v('tam')) l.push('Tamaño aproximado: ' + v('tam'));
+  if (v('estilo')) l.push('Estilo: ' + v('estilo'));
+  const pr = f.querySelector('input[name=primero]:checked'); if (pr) l.push(pr.value + '.');
+  const di = v('dia'); if (di) l.push('Me va mejor el ' + di + '.');
+  l.push('', 'Gracias.');
+  window.open(waUrl(l.join('\n')), '_blank', 'noopener');
+});
+
+/* ---------- Aparición suave ---------- */
+const rev = document.querySelectorAll('.rev');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('ve'); io.unobserve(en.target); }
+  }), {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+  rev.forEach(el => io.observe(el));
+} else rev.forEach(el => el.classList.add('ve'));
+</script>
+</body>
+</html>
