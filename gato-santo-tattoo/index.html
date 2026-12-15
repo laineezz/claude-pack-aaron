@@ -136,8 +136,8 @@ p{margin:0 0 1em}
 /* Galería */
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1) 30px;padding:0 var(--pad) 4px}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;background:transparent;border:1px solid var(--line-d);color:#cfc9be;font:600 .78rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:13px 18px;cursor:pointer;transition:all .3s}
-.chip:hover{border-color:var(--gold);color:#fff}
+.chip,.jump{flex:none;background:transparent;border:1px solid var(--line-d);color:#cfc9be;font:600 .78rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:13px 18px;cursor:pointer;transition:all .3s}
+.chip:hover,.jump:hover{border-color:var(--gold);color:#fff}
 .chip.on{background:var(--gold);border-color:var(--gold);color:#120f08}
 .chip sup{font-size:.62rem;margin-left:4px;opacity:.75}
 .grid-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
@@ -319,12 +319,12 @@ p{margin:0 0 1em}
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#inicio" aria-label="Gato Santo Tattoo, inicio"><b>Gato Santo</b><small>Tattoo</small></a>
-  <nav class="nav" aria-label="Principal"><a href="#estilos">Estilos</a><a href="#galeria">Galería</a><a href="#proceso">Proceso</a><a href="#cuidados">Cuidados</a><a href="#disenos">Diseños y regalo</a><a href="#faq">FAQ</a></nav>
+  <nav class="nav" aria-label="Principal"><a href="#estilos">Estilos</a><a href="#galeria">Galería</a><a href="#proceso">Proceso</a><a href="#cuidados">Cuidados</a><a href="#disenos">Diseños y regalo</a><a href="estilos.html">Guía de estilos</a><a href="#faq">FAQ</a></nav>
   <a class="btn" href="https://wa.me/34647961432?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita%20para%20un%20tatuaje." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg><span>Pedir cita</span></a>
   <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
 </div></header>
 <nav class="mnav" aria-label="Menú móvil">
-  <a class="ml" href="#estilos">Estilos</a><a class="ml" href="#galeria">Galería</a><a class="ml" href="#proceso">Proceso</a><a class="ml" href="#cuidados">Cuidados</a><a class="ml" href="#disenos">Diseños y regalo</a><a class="ml" href="#faq">FAQ</a><a class="ml" href="#contacto">Contacto</a>
+  <a class="ml" href="#estilos">Estilos</a><a class="ml" href="#galeria">Galería</a><a class="ml" href="#proceso">Proceso</a><a class="ml" href="#cuidados">Cuidados</a><a class="ml" href="#disenos">Diseños y regalo</a><a class="ml" href="estilos.html">Guía de estilos</a><a class="ml" href="#faq">FAQ</a><a class="ml" href="#contacto">Contacto</a>
   <a class="btn" href="https://wa.me/34647961432?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita%20para%20un%20tatuaje." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg><span>Pedir cita por WhatsApp</span></a>
   <p>C. Río Sorbe, 2, 28803 Alcalá de Henares (Madrid)<br>Martes a viernes · 11:00–20:00</p>
 </nav>
@@ -392,7 +392,7 @@ p{margin:0 0 1em}
   <span class="style-in"><strong>Diseños flash</strong><small>Diseños listos para tatuar.</small></span>
 </a>
   </div>
-  <div class="styles-foot"><p>¿No tienes claro el estilo? Cuéntanos tu idea por WhatsApp.</p><a class="btn" href="https://wa.me/34647961432?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita%20para%20un%20tatuaje." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg><span>Pedir cita por WhatsApp</span></a></div>
+  <div class="styles-foot"><p>¿No tienes claro el estilo? Mira la <a class="link" href="estilos.html">Guía de estilos</a></p><a class="btn" href="https://wa.me/34647961432?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita%20para%20un%20tatuaje." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1 3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg><span>Pedir cita por WhatsApp</span></a></div>
 </div></section>
 
 <section class="sec dark" id="galeria"><div class="wrap">
@@ -559,7 +559,7 @@ p{margin:0 0 1em}
   <div class="foot-g">
     <div><a class="logo" href="#inicio" aria-label="Gato Santo Tattoo, inicio"><b>Gato Santo</b><small>Tattoo</small></a><p>Estudio de tatuajes en Alcalá de Henares.</p></div>
     <div><h4>Estudio</h4><ul><li><a href="#estilos">Estilos</a></li><li><a href="#galeria">Galería</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#cuidados">Cuidados</a></li></ul></div>
-    <div><h4>Más</h4><ul><li><a href="#disenos">Diseños y tarjeta regalo</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="#reserva">Pedir cita</a></li></ul></div>
+    <div><h4>Más</h4><ul><li><a href="estilos.html">Guía de estilos</a></li><li><a href="#disenos">Diseños y tarjeta regalo</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="#reserva">Pedir cita</a></li></ul></div>
     <div><h4>Contacto</h4><ul><li>C. Río Sorbe, 2</li><li>28803 Alcalá de Henares (Madrid)</li><li><a href="tel:+34647961432">+34 647 96 14 32</a></li><li>Martes a viernes · 11:00–20:00</li><li><a href="https://www.instagram.com/estherlimonestattoo/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
   </div>
   <div class="foot-b"><span>© <span class="year">2026</span> Gato Santo Tattoo · Alcalá de Henares</span><span>Reservas solo por WhatsApp</span></div>
@@ -583,7 +583,15 @@ var bu=$('.burger');bu.addEventListener('click',function(){var o=document.body.c
 $$('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open');bu.setAttribute('aria-expanded',false)})});
 // Vídeo de portada
 var hv=$('.hero video');
-if(hv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){hv.src=hv.dataset.src;var p=hv.play();if(p&&p.catch)p.catch(function(){});}
+if(hv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ hv.loop=true;hv.muted=true;hv.src=hv.dataset.src;
+ var hp=function(){var p=hv.play();if(p&&p.catch)p.catch(function(){})};hp();
+ hv.addEventListener('ended',function(){hv.currentTime=0;hp()});
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)hp()});
+ var kick=function(){if(hv.paused)hp()};
+ window.addEventListener('touchstart',kick,{passive:true,once:true});
+ window.addEventListener('click',kick,{once:true});
+}
 // Aparición al hacer scroll
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 $$('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
@@ -592,7 +600,7 @@ var vio=('IntersectionObserver' in window)?new IntersectionObserver(function(es)
 $$('.g-item video').forEach(function(v){vio?vio.observe(v):(v.src=v.dataset.src)});
 // Filtro de la galería
 var items=$$('.g-item'),gal=$('#galeria'),LIMIT=12;
-items.forEach(function(it,i){if(i>=LIMIT)it.classList.add('more')});
+if(gal)items.forEach(function(it,i){if(i>=LIMIT)it.classList.add('more')});
 function filter(f){
  $$('.chip').forEach(function(c){var on=c.dataset.f===f;c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
  var n=0;items.forEach(function(it){var ok=f==='all'||(' '+it.dataset.styles+' ').indexOf(' '+f+' ')>-1;it.classList.toggle('hide',!ok);if(ok){it.classList.toggle('more',f==='all'&&n>=LIMIT);n++}else{it.classList.remove('more')}});
@@ -604,11 +612,12 @@ var mb=$('.g-more button');if(mb)mb.addEventListener('click',function(){gal.clas
 // Tarjetas de estilo que filtran la galería
 $$('[data-go]').forEach(function(a){a.addEventListener('click',function(){filter(a.dataset.go)})});
 // Visor a pantalla completa
+if($('.lb')){
 var lb=$('.lb'),stage=$('.lb-stage'),cap=$('.lb-cap'),cur=0,list=[];
 function render(){var it=list[cur],full=it.dataset.full,alt=it.getAttribute('aria-label').replace('Ampliar: ','');
  stage.innerHTML=it.dataset.type==='v'?'<video autoplay muted loop playsinline poster="'+it.dataset.poster+'" src="'+full+'"></video>':'<img src="'+full+'" alt="'+alt+'">';
  cap.textContent=alt+' · '+(cur+1)+' / '+list.length;}
-function open(it){list=items.filter(function(x){return !x.classList.contains('hide')&&getComputedStyle(x).display!=='none'});cur=Math.max(0,list.indexOf(it));render();lb.classList.add('on');document.body.style.overflow='hidden'}
+function open(it){var sc=it.closest('.lb-group');list=(sc?$$('.g-item',sc):items).filter(function(x){return !x.classList.contains('hide')&&getComputedStyle(x).display!=='none'});cur=Math.max(0,list.indexOf(it));render();lb.classList.add('on');document.body.style.overflow='hidden'}
 function close(){lb.classList.remove('on');stage.innerHTML='';document.body.style.overflow=''}
 function go(d){cur=(cur+d+list.length)%list.length;render()}
 items.forEach(function(it){it.addEventListener('click',function(){open(it)});it.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(it)}})});
@@ -617,9 +626,10 @@ lb.addEventListener('click',function(e){if(e.target===lb||e.target===stage)close
 document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)go(dx<0?1:-1);sx=null});
+}
 // Formulario: abre WhatsApp con el mensaje escrito
 var form=$('.form');
-form.addEventListener('submit',function(e){e.preventDefault();
+if(form)form.addEventListener('submit',function(e){e.preventDefault();
  var g=function(n){var el=form.querySelector('[name="'+n+'"]:checked')||form.querySelector('[name="'+n+'"]:not([type=radio])');return el?el.value.trim():''};
  var idea=g('idea');if(!idea){form.classList.add('err');form.querySelector('[name=idea]').focus();return}
  form.classList.remove('err');
