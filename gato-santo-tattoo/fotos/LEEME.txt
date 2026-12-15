@@ -1,7 +1,11 @@
 Fotos de la web (se activan solas al guardarlas aquí, sin tocar el código):
 
-  hero.jpg     Foto grande de la portada (horizontal, mínimo 1920 px de ancho)
-  estudio.jpg  Foto de la sección "El estudio" (vertical, mínimo 1000 px de ancho)
+  hero.jpg            Portada: una persona tatuando, horizontal, mínimo 1920 px de ancho
+  menu.jpg            Fondo del menú en móvil: vertical, mínimo 900 px de ancho
+  estudio.jpg         Sección "El estudio": vertical, mínimo 1000 px de ancho
+  estilo-acuarela.jpg, estilo-bg.jpg, estilo-black.jpg,
+  estilo-dot.jpg, estilo-geo.jpg, estilo-real.jpg
+                      Una foto por estilo de tatuaje (cuadrada o vertical)
 
 Galería de trabajos: guarda las fotos aquí (trabajo-01.jpg, trabajo-02.jpg...) y
 añádelas en index.html, dentro de "galeria: []", así:

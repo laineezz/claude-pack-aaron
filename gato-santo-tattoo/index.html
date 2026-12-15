@@ -136,6 +136,7 @@ section{padding:clamp(3.2rem,7vw,5.2rem) 0;position:relative;scroll-margin-top:6
   opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;
 }
 .menu.abierto{opacity:1;visibility:visible}
+.menu.con-foto{background:linear-gradient(rgba(11,10,8,.82),rgba(11,10,8,.9)),var(--foto-menu) center/cover no-repeat}
 .menu a{font-family:var(--titulos);font-weight:600;text-transform:uppercase;font-size:2.2rem;text-decoration:none;color:var(--hueso)}
 .menu .btn{font-family:var(--texto);font-size:1rem;margin-top:.6rem}
 
@@ -190,6 +191,10 @@ section{padding:clamp(3.2rem,7vw,5.2rem) 0;position:relative;scroll-margin-top:6
 .rejilla-estilos{display:grid;gap:.7rem}
 .estilo{background:var(--negro);border:1px solid var(--linea);border-radius:var(--radio);padding:1.6rem 1.5rem 1.7rem;display:grid;gap:.8rem;align-content:start;transition:background .35s,border-color .35s}
 .estilo:hover{background:var(--carbon-2);border-color:var(--oro)}
+.estilo{position:relative;overflow:hidden;isolation:isolate}
+.estilo.con-foto{min-height:300px;align-content:end;background:linear-gradient(180deg,rgba(11,10,8,.15) 0%,rgba(11,10,8,.92) 78%),var(--foto) center/cover no-repeat}
+.estilo.con-foto .ico{display:none}
+.estilo.con-foto p{color:#e2dac6}
 .estilo .ico{width:64px;height:64px}
 .estilo h3{font-size:1.9rem;color:var(--oro-claro)}
 .estilo p{margin:0;color:#c8c0ac;font-size:1rem}
@@ -832,9 +837,10 @@ document.querySelectorAll('[data-wa]').forEach(a => {
 });
 
 /* ---------- Fotos de fondo (se activan solas si existen en la carpeta fotos/) ---------- */
-const FOTOS = { hero: 'fotos/hero.jpg', estudio: 'fotos/estudio.jpg' };
+const FOTOS = { hero: 'fotos/hero.jpg', estudio: 'fotos/estudio.jpg', menu: 'fotos/menu.jpg' };
 function conFoto(src, ok){ const i = new Image(); i.onload = () => ok(src); i.src = src; }
 conFoto(FOTOS.hero, src => { const e = document.getElementById('foto-hero'); e.style.backgroundImage = 'url(' + src + ')'; e.classList.add('lista'); });
+conFoto(FOTOS.menu, src => { const m = document.getElementById('menu'); m.style.setProperty('--foto-menu', 'url(' + src + ')'); m.classList.add('con-foto'); });
 conFoto(FOTOS.estudio, src => { const e = document.getElementById('foto-estudio'); e.style.backgroundImage = 'url(' + src + ')'; e.classList.add('con-foto'); });
 
 /* ---------- Año ---------- */
@@ -892,8 +898,10 @@ const ESTILOS = [
   ['Realistas', 'real', 'Retratos, animales y objetos con el detalle fiel del original.']
 ];
 document.getElementById('estilos-lista').innerHTML = ESTILOS.map(([n, k, d]) =>
-  '<article class="estilo"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">' + ICONOS[k] + '</svg><h3>' + n + '</h3><p>' + d + '</p></article>'
+  '<article class="estilo" data-foto="fotos/estilo-' + k + '.jpg"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">' + ICONOS[k] + '</svg><h3>' + n + '</h3><p>' + d + '</p></article>'
 ).join('');
+
+document.querySelectorAll('.estilo[data-foto]').forEach(c => conFoto(c.dataset.foto, src => { c.style.setProperty('--foto', 'url(' + src + ')'); c.classList.add('con-foto'); }));
 
 /* ---------- Galería y visor ---------- */
 const caja = document.getElementById('galeria-caja');
